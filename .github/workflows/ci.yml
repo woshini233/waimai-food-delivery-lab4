@@ -1,0 +1,95 @@
+name: lab4-ci
+
+# 实验四 CI：静态分析（pylint + bandit）+ 项目回归测试（实验三 513 例）
+# + 实验四新增单元/集成测试 + 模糊测试冒烟。
+# 仓库根目录 = 实验4/（project/ 为被测系统，test/ 为实验四测试）。
+
+"on":
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  analysis-and-test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      QT_QPA_PLATFORM: offscreen
+      PYTHONUNBUFFERED: "1"
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      # PyQt5 wheel 自带 Qt 运行库，但 offscreen 平台插件在无头 runner 上
+      # 仍需要 libEGL/libGL/libxkbcommon 等系统库。
+      - name: Install Qt runtime libraries
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends \
+            libegl1 libgl1 libxkbcommon-x11-0 libdbus-1-3
+
+      - name: Install Python dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install PyQt5 pytest pytest-cov pytest-timeout pylint bandit
+
+      # ---- 1) 静态分析：pylint（只报告，不阻断） ----
+      - name: Pylint project/waimai (report only)
+        run: |
+          set -o pipefail
+          pylint project/waimai --output-format=text 2>&1 | tee pylint.txt || true
+          echo "----- pylint tail -----"
+          tail -n 25 pylint.txt
+
+      # ---- 2) 静态分析：bandit（只报告，不阻断） ----
+      - name: Bandit security scan (report only)
+        run: |
+          bandit -r project/waimai -f json -o bandit.json || true
+          python -c "import json; d=json.load(open('bandit.json',encoding='utf-8')); print('bandit issues:', len(d.get('results', [])))"
+
+      # ---- 3) 实验三基线回归测试（513 例，含覆盖报告） ----
+      - name: Project regression tests (pytest + coverage)
+        working-directory: project
+        run: |
+          set -o pipefail
+          python -m pytest tests -p no:cacheprovider -q \
+            --cov=waimai --cov-report=term --cov-report=xml:coverage.xml \
+            2>&1 | tee ../pytest-project.log
+
+      # ---- 4) 实验四新增单元 + 集成测试 ----
+      - name: Lab4 unit and integration tests
+        run: |
+          set -o pipefail
+          PYTHONPATH=project python -m pytest test/unit test/integration \
+            -p no:cacheprovider -q 2>&1 | tee pytest-lab4.log
+
+      # ---- 5) 模糊测试冒烟（60 秒预算，纯 Python fuzzer） ----
+      - name: Fuzz smoke test (60s)
+        run: |
+          set -o pipefail
+          timeout 60 python test/fuzz/fuzzer.py --target current --execs 20000 --time 55 \
+            2>&1 | tee fuzz-smoke.log
+
+      # ---- 6) 结果留档 ----
+      - name: Upload analysis and test artifacts
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: lab4-analysis-and-coverage
+          path: |
+            bandit.json
+            pylint.txt
+            pytest-project.log
+            pytest-lab4.log
+            fuzz-smoke.log
+            project/coverage.xml
+          if-no-files-found: warn

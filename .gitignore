@@ -10,10 +10,11 @@ project/dist/
 project/runtime/
 project/.coverage
 project/.pytest_cache/
-project/**/__pycache__/
-project/**/*.pyc
 project/*.egg-info/
+**/__pycache__/
+**/*.pyc
 
-# 分析/测试过程中产生的临时文件
-analyze/_raw/*.tmp
+# 测试/分析运行产物（可随时重建，不入库）
+test/fuzz/corpus/crashes_current/
 test/**/_tmp/
+analyze/_raw/*.tmp
