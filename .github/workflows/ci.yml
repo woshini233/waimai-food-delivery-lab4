@@ -43,10 +43,14 @@ jobs:
           pip install PyQt5 pytest pytest-cov pytest-timeout pylint bandit
 
       # ---- 1) 静态分析：pylint（只报告，不阻断） ----
+      # 必须显式带 --rcfile：仓库根目录没有 pyproject.toml，否则 pylint 读不到
+      # project/pyproject.toml 里的 extension-pkg-allow-list（PyQt5 会报 E0611）
+      # 和禁用项，评分会从 10.00 掉到 8.x。
       - name: Pylint project/waimai (report only)
         run: |
           set -o pipefail
-          pylint project/waimai --output-format=text 2>&1 | tee pylint.txt || true
+          pylint --rcfile=project/pyproject.toml project/waimai --score=y \
+            --output-format=text 2>&1 | tee pylint.txt || true
           echo "----- pylint tail -----"
           tail -n 25 pylint.txt
 
@@ -56,12 +60,14 @@ jobs:
           bandit -r project/waimai -f json -o bandit.json || true
           python -c "import json; d=json.load(open('bandit.json',encoding='utf-8')); print('bandit issues:', len(d.get('results', [])))"
 
-      # ---- 3) 实验三基线回归测试（513 例，含覆盖报告） ----
+      # ---- 3) 实验三基线回归测试（520 例，含覆盖报告） ----
+      # 不加 -q：project/pyproject.toml 的 addopts 已含 -q，叠加成 -qq 会把
+      # 最终「520 passed」统计行也吞掉，CI 日志里就看不到用例数。
       - name: Project regression tests (pytest + coverage)
         working-directory: project
         run: |
           set -o pipefail
-          python -m pytest tests -p no:cacheprovider -q \
+          python -m pytest tests -p no:cacheprovider \
             --cov=waimai --cov-report=term --cov-report=xml:coverage.xml \
             2>&1 | tee ../pytest-project.log
 
