@@ -1,4 +1,4 @@
-﻿"""订单服务（M3/M4 用例层）：下单、支付、取消、确认收货、评价与改价。
+"""订单服务（M3/M4 用例层）：下单、支付、取消、确认收货、评价与改价。
 
 * **下单**：一个事务内完成「扣库存 → 写订单与明细快照 → 累加销量 → 清空购物车 → 幂等登记 → 审计日志」；
   ``request_no`` 重复提交时直接返回已有订单（REQ-023 防重复下单）。
@@ -9,6 +9,7 @@
 
 from __future__ import annotations
 
+import sqlite3
 from datetime import timedelta
 
 from waimai.data.database import Database
@@ -35,6 +36,7 @@ from waimai.domain.entities import (
 from waimai.domain.enums import OrderEvent, OrderStatus, PaymentMethod, Permission
 from waimai.domain.errors import (
     BusinessRuleError,
+    DuplicateRequestError,
     NotFoundError,
     PaymentError,
     ValidationError,
@@ -108,6 +110,12 @@ class OrderService:
             return repeated
         cart = self._carts.load(session.user_id)
         if not cart.items:
+            # 并发重复提交的第二个请求可能在上面的幂等查询之后、这里之前
+            # 被第一个请求清空了购物车（D11）：再查一次幂等表，命中就返回原单，
+            # 不要误报「购物车是空的」。
+            repeated = self._orders.by_request_no(request_no)
+            if repeated is not None:
+                return repeated
             raise ValidationError("购物车是空的")
         view = self._cart_service.build_view(cart)
         if view.warnings:
@@ -136,17 +144,37 @@ class OrderService:
             payment_deadline_at=moment + timedelta(minutes=self._pay_timeout_minutes()),
         )
         day = moment.date()
-        with self._db.transaction():
-            for item in cart.items:
-                reserved = self._stocks.deduct(shop.shop_id, item.dish_id, day, item.qty)
-                if not reserved:
-                    raise BusinessRuleError(f"「{item.dish_name}」库存不足，下单失败")
-            self._orders.create(order)
-            for item in cart.items:
-                self._dishes.add_sales(item.dish_id, item.qty)
-            self._carts.clear(session.user_id)
-            self._idempotency.remember(request_no, order_no)
-            self._write_log(session, "创建订单", order_no, f"应付 {order.payable_cents} 分")
+        try:
+            with self._db.transaction():
+                # 缺陷 D11：幂等判定必须和「建单」在同一把写锁（BEGIN IMMEDIATE）内。
+                # 原先只在事务外查一次，并发/重复提交时会撞 orders.request_no
+                # 唯一约束，把 sqlite3.IntegrityError 抛到服务边界之外。
+                repeated = self._orders.by_request_no(request_no)
+                if repeated is not None:
+                    return repeated
+                for item in cart.items:
+                    reserved = self._stocks.deduct(
+                        shop.shop_id, item.dish_id, day, item.qty
+                    )
+                    if not reserved:
+                        raise BusinessRuleError(
+                            f"「{item.dish_name}」库存不足，下单失败"
+                        )
+                self._orders.create(order)
+                for item in cart.items:
+                    self._dishes.add_sales(item.dish_id, item.qty)
+                self._carts.clear(session.user_id)
+                self._idempotency.remember(request_no, order_no)
+                self._write_log(
+                    session, "创建订单", order_no, f"应付 {order.payable_cents} 分"
+                )
+        except sqlite3.IntegrityError as exc:
+            # 事务已回滚（库存/购物车/日志都撤销），若并发方已提交同 request_no，
+            # 直接返回那一单；否则转成业务异常，保证异常类型不越过服务边界。
+            repeated = self._orders.by_request_no(request_no)
+            if repeated is not None:
+                return repeated
+            raise DuplicateRequestError(request_no) from exc
         return self._orders.must_get(order_no)
 
     def pay(self, session: Session, order_id: str, method: PaymentMethod) -> Order:

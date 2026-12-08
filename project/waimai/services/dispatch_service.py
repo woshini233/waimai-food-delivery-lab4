@@ -14,6 +14,9 @@
 
 from __future__ import annotations
 
+import sqlite3
+from datetime import datetime
+
 from ..data import mappers
 from ..data.database import Database
 from ..data.repositories import (
@@ -97,7 +100,7 @@ class DispatchService:
         self._ensure_grabbable(order)
         moment = self._clock.now()
         with self._db.transaction():
-            self._bind_courier(order, session.user_id)
+            self._bind_courier(order.order_id, session.user_id, moment)
             record = DeliveryRecord(
                 delivery_id=new_delivery_id(moment),
                 order_id=order.order_id,
@@ -107,7 +110,10 @@ class DispatchService:
                 grabbed_at=moment,
                 picked_up_at=moment,
             )
-            record.delivery_id = self._deliveries.create(record, "配送中")
+            try:
+                record.delivery_id = self._deliveries.create(record, "配送中")
+            except sqlite3.IntegrityError as exc:
+                raise BusinessRuleError("该订单已被其他配送员接走，请刷新后重试") from exc
             self._flow.transition(
                 order_id,
                 OrderEvent.START_DELIVERY,
@@ -127,7 +133,7 @@ class DispatchService:
         self._ensure_available(courier)
         moment = self._clock.now()
         with self._db.transaction():
-            self._bind_courier(order, courier_id)
+            self._bind_courier(order.order_id, courier_id, moment)
             record = DeliveryRecord(
                 delivery_id=new_delivery_id(moment),
                 order_id=order.order_id,
@@ -137,7 +143,10 @@ class DispatchService:
                 grabbed_at=moment,
                 picked_up_at=moment,
             )
-            record.delivery_id = self._deliveries.create(record, "配送中")
+            try:
+                record.delivery_id = self._deliveries.create(record, "配送中")
+            except sqlite3.IntegrityError as exc:
+                raise BusinessRuleError("该订单已被其他配送员接走，请刷新后重试") from exc
             self._flow.transition(
                 order_id,
                 OrderEvent.START_DELIVERY,
@@ -214,7 +223,15 @@ class DispatchService:
         if order.courier_id:
             raise BusinessRuleError("该订单已被其他配送员接走")
 
-    def _bind_courier(self, order: Order, courier_id: str) -> None:
-        """把骑手归属写入订单（状态机的 ASSIGN_COURIER 副作用由此承担）。"""
-        order.courier_id = courier_id
-        self._orders.save(order)
+    def _bind_courier(self, order_id: str, courier_id: str, moment: datetime) -> None:
+        """原子地把骑手归属写入订单（状态机的 ASSIGN_COURIER 副作用由此承担）。
+
+        缺陷 D8：原先「事务外检查 + 事务内无条件覆盖」在并发抢/派同一单时会让
+        第二个请求覆盖 courier_id 或撞 ``delivery_records.order_id`` 唯一约束。
+        改为条件 UPDATE（``courier_id IS NULL AND status='待配送'``），只有真正
+        抢到的那一个请求能继续，输家得到普通业务异常而不是 sqlite3 异常。
+        """
+        if not self._orders.claim_courier(
+            order_id, courier_id, OrderStatus.READY_TO_DISPATCH, moment
+        ):
+            raise BusinessRuleError("该订单已被其他配送员接走，请刷新后重试")

@@ -136,6 +136,12 @@ class CartService:
             warnings.append(f"未达起送价（满 {shop.min_order_cents / 100:.0f} 元起送）")
         day = now.date()
         for item in view.cart.items:
+            # 缺陷 D5：加购后商家可能下架菜品，结算/下单前必须重新校验上架状态，
+            # 否则「已下架」的菜仍能下单成功。
+            dish = self._dishes.by_id(item.dish_id)
+            if dish is None or not dish.is_on_sale:
+                warnings.append(f"「{item.dish_name}」已下架，请从购物车移除")
+                continue
             stock = self._stocks.get(shop.shop_id, item.dish_id, day)
             left = stock.qty if stock else 0
             if left < item.qty:

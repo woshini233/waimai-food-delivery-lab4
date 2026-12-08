@@ -482,6 +482,31 @@ class OrderRepository:
         _update(self._db, "orders", mappers.order_update_columns(order),
                 "id", order_pk)
 
+    def claim_courier(
+        self,
+        order_id: str,
+        courier_id: str,
+        status: OrderStatus,
+        moment: datetime,
+    ) -> bool:
+        """原子地占用骑手归属（条件更新，缺陷 D8）。
+
+        仅当「订单尚无骑手且仍处于 ``status``」时更新命中；并发抢/派同一单时
+        至多一个请求返回 ``True``，其余返回 ``False``，由服务层转成业务异常。
+        ``moment`` 取自注入的时钟，保证测试与业务时间戳一致。
+        """
+        affected = self._db.execute(
+            "UPDATE orders SET courier_id = ?, updated_at = ? "
+            "WHERE order_no = ? AND courier_id IS NULL AND status = ?",
+            (
+                mappers.to_pk(courier_id),
+                mappers.to_iso(moment),
+                order_id,
+                status.value,
+            ),
+        )
+        return affected == 1
+
     def set_cancel_reason(self, order_id: str, reason: str) -> None:
         """记录取消/拒单原因。"""
         _update(self._db, "orders", {"cancel_reason": reason}, "id", self.pk(order_id))
@@ -566,13 +591,22 @@ class OrderRepository:
                 for row in self._db.query_all(sql, params)}
 
     def daily_summary(self, shop_id: str, since: datetime) -> list[sqlite3.Row]:
-        """按天下单数与营业额（商家营业统计页，REQ-025）。"""
+        """按天下单数与营业额（商家营业统计页，REQ-025）。
+
+        营业额只累计「已完成」订单（缺陷 D3）：已退款/退款中/待支付/配送失败
+        都不再计入，与平台看板 GMV 的口径保持一致。``orders`` 仍是下单口径
+        （只排除已取消），用于展示当日单量。
+        """
         return self._db.query_all(
             "SELECT substr(created_at, 1, 10) AS day, COUNT(*) AS orders, "
-            "SUM(payable_cents) AS revenue_cents FROM orders "
-            "WHERE shop_id = ? AND created_at >= ? "
+            "SUM(CASE WHEN status = ? THEN payable_cents ELSE 0 END) AS revenue_cents "
+            "FROM orders WHERE shop_id = ? AND created_at >= ? "
             "AND status NOT IN ('已取消') GROUP BY day ORDER BY day",
-            (mappers.to_pk(shop_id), mappers.to_iso(since)),
+            (
+                OrderStatus.COMPLETED.value,
+                mappers.to_pk(shop_id),
+                mappers.to_iso(since),
+            ),
         )
 
 

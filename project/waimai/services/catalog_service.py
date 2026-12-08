@@ -8,6 +8,7 @@
 
 from __future__ import annotations
 
+import sqlite3
 from datetime import date
 
 from waimai.data.database import Database
@@ -123,7 +124,11 @@ class CatalogService:
             description=description.strip(),
         )
         with self._db.transaction():
-            dish_id = self._dishes.create(dish)
+            self._ensure_name_unique(shop.shop_id, dish.name)
+            try:
+                dish_id = self._dishes.create(dish)
+            except sqlite3.IntegrityError as exc:
+                raise ValidationError(f"菜品「{dish.name}」已存在，请换一个名称") from exc
             self._log(session, "新增菜品", dish_id)
         created = self._dishes.by_id(dish_id)
         if created is None:  # pragma: no cover
@@ -153,7 +158,12 @@ class CatalogService:
         if description is not None:
             dish.description = description.strip()
         with self._db.transaction():
-            self._dishes.update(dish)
+            if name is not None:
+                self._ensure_name_unique(dish.shop_id, dish.name, dish.dish_id)
+            try:
+                self._dishes.update(dish)
+            except sqlite3.IntegrityError as exc:
+                raise ValidationError(f"菜品「{dish.name}」已存在，请换一个名称") from exc
             self._log(session, "编辑菜品", dish_id)
         return self.dish(dish_id)
 
@@ -240,6 +250,20 @@ class CatalogService:
         return self._own_shop(session)
 
     # ---- 内部 ----
+
+    def _ensure_name_unique(
+        self, shop_id: str, name: str, exclude_dish_id: str = ""
+    ) -> None:
+        """同一店铺内菜品名必须唯一（缺陷 D2）。
+
+        ``dishes`` 表有 ``UNIQUE(shop_id, name)``，但服务层若不预检，SQLite 的
+        :class:`sqlite3.IntegrityError` 会越过服务边界直接抛给调用方（实验三
+        REV-111 同类问题）。这里在事务内预检，配合上面的 IntegrityError 兜底，
+        保证并发下也只会得到 :class:`ValidationError`。
+        """
+        for other in self._dishes.list_by_shop(shop_id, include_off_sale=True):
+            if other.name == name and other.dish_id != exclude_dish_id:
+                raise ValidationError(f"菜品「{name}」已存在，请换一个名称")
 
     def _own_shop(self, session: Session) -> Shop:
         shop = self._shops.by_owner(session.user_id)
