@@ -3,6 +3,85 @@
   "source": "GitHub REST API /actions/runs（2026-12-09 采集）",
   "runs": [
     {
+      "id": 48137976707,
+      "name": "lab4-ci",
+      "event": "push",
+      "head_branch": "main",
+      "head_sha": "2b0e211e8c4015fb349be542e0a574cd771b155d",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-08T19:05:45Z",
+      "updated_at": "2026-12-08T19:06:42Z",
+      "html_url": "https://github.com/woshini233/waimai-food-delivery-lab4/actions/runs/48137976707",
+      "jobs": [
+        {
+          "name": "analysis-and-test",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-08T19:05:49Z",
+          "completed_at": "2026-12-08T19:06:42Z",
+          "steps": [
+            {
+              "name": "Set up job",
+              "conclusion": "success"
+            },
+            {
+              "name": "Checkout",
+              "conclusion": "success"
+            },
+            {
+              "name": "Set up Python 3.12",
+              "conclusion": "success"
+            },
+            {
+              "name": "Install Qt runtime libraries",
+              "conclusion": "success"
+            },
+            {
+              "name": "Install Python dependencies",
+              "conclusion": "success"
+            },
+            {
+              "name": "Pylint project/waimai (report only)",
+              "conclusion": "success"
+            },
+            {
+              "name": "Bandit security scan (report only)",
+              "conclusion": "success"
+            },
+            {
+              "name": "Project regression tests (pytest + coverage)",
+              "conclusion": "success"
+            },
+            {
+              "name": "Lab4 unit and integration tests",
+              "conclusion": "success"
+            },
+            {
+              "name": "Fuzz smoke test (60s)",
+              "conclusion": "success"
+            },
+            {
+              "name": "Upload analysis and test artifacts",
+              "conclusion": "success"
+            },
+            {
+              "name": "Post Set up Python 3.12",
+              "conclusion": "success"
+            },
+            {
+              "name": "Post Checkout",
+              "conclusion": "success"
+            },
+            {
+              "name": "Complete job",
+              "conclusion": "success"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": 48136753489,
       "name": "lab4-ci",
       "event": "push",
