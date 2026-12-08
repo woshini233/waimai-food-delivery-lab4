@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# 虚拟环境（含用 --target 装进去的第三方包，不入库）
+.venv/
+vendor/
+
+# 测试与覆盖率产物
+.pytest_cache/
+pytest-cache-files-*/
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+reports/
+
+# 运行时数据库与日志（可重新生成）
+runtime/
+*.db
+*.db-wal
+*.db-shm
+*.log
+
+# 编辑器
+.vscode/
+.idea/

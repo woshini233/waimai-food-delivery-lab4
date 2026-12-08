@@ -1,0 +1,19 @@
+# 实验四工作区：只保留源码、分析记录与测试记录
+_tmp/
+_lab4_manual.txt
+实验四：软件分析、测试与修复.pdf
+
+# Python
+project/.venv/
+project/build/
+project/dist/
+project/runtime/
+project/.coverage
+project/.pytest_cache/
+project/**/__pycache__/
+project/**/*.pyc
+project/*.egg-info/
+
+# 分析/测试过程中产生的临时文件
+analyze/_raw/*.tmp
+test/**/_tmp/

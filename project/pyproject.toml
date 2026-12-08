@@ -1,0 +1,89 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "waimai"
+version = "0.1.0"
+description = "外卖点餐与配送系统（软件工程实验三：软件实现与构建）"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "邓兴宇", email = "241220091@smail.nju.edu.cn" }]
+keywords = ["software-engineering", "pyqt5", "sqlite", "food-delivery"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.12",
+    "Environment :: Win32 (MS Windows)",
+    "Topic :: Office/Business",
+]
+dependencies = ["PyQt5>=5.15,<6"]
+
+[project.optional-dependencies]
+dev = [
+    "pylint==3.3.9",
+    "pytest>=8",
+    "pytest-cov>=5",
+    "build>=1.2",
+]
+
+[project.gui-scripts]
+waimai = "waimai.app:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["waimai*"]
+
+[tool.setuptools.package-data]
+waimai = ["data/schema.sql", "ui/styles/*.qss"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q --strict-markers"
+markers = ["slow: 需要较长执行时间的用例"]
+
+[tool.coverage.run]
+source = ["waimai"]
+branch = true
+omit = ["*/ui/*", "*/__main__.py"]
+
+[tool.coverage.report]
+show_missing = true
+skip_covered = false
+exclude_lines = [
+    "pragma: no cover",
+    "if TYPE_CHECKING:",
+    "raise NotImplementedError",
+]
+
+[tool.pylint.main]
+py-version = "3.12"
+jobs = 1
+persistent = "no"
+ignore-paths = ["^\\.venv/.*$", "^build/.*$", "^dist/.*$"]
+
+[tool.pylint.format]
+max-line-length = 100
+
+[tool.pylint.typecheck]
+# PyQt5 是 C 扩展模块，astroid 默认不做二进制内省，会把 QWidget/Qt 等全判成 E0611；
+# 将三个常用子模块加入允许列表后 pylint 才能看到真实符号。
+extension-pkg-allow-list = ["PyQt5.QtCore", "PyQt5.QtGui", "PyQt5.QtWidgets"]
+
+[tool.pylint.design]
+max-attributes = 28
+max-args = 10
+max-locals = 25
+max-branches = 20
+max-statements = 80
+max-module-lines = 1200
+
+[tool.pylint."messages control"]
+disable = [
+    "duplicate-code",
+    "fixme",
+    "too-many-positional-arguments",
+    # 说明：接口实现类/值对象天然只有 1~2 个公开方法（如 SystemClock 只有 now），
+    # 这不是设计缺陷；全仓仅此一条结构性豁免，报告「代码风格检查」一节会引用本行。
+    "too-few-public-methods",
+]
