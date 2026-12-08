@@ -1,0 +1,20 @@
+{
+  "tool": "crosshair",
+  "version": "0.0.116",
+  "command": "crosshair.exe check analyze\\crosshair\\{planted_flaws_spec.py, rules_before_fix_spec.py, rules_after_fix_spec.py} --per_condition_timeout=45（PYTHONPATH=实验4\\project）",
+  "scan_time": "2026-12-09T02:50:40+08:00",
+  "target": "analyze/crosshair 下的契约副本（对应 project/waimai/domain/rules.py 与 infra/planted_flaws.py）",
+  "findings": [
+    {
+      "id": "CH-001",
+      "file": "waimai/infra/planted_flaws.py",
+      "line": 76,
+      "rule": "ZeroDivisionError",
+      "cwe": "CWE-369",
+      "message": "error: ZeroDivisionError:  when calling average_cents(0, 0)（检验副本 analyze/crosshair/planted_flaws_spec.py:80）",
+      "planted_defect_id": "P8",
+      "classification": "TP",
+      "reason": "CrossHair 自动求解出反例 count=0 → ZeroDivisionError，是 P8 的直接证据；与人工复现 `average_cents(100, 0)` 一致。"
+    }
+  ]
+}

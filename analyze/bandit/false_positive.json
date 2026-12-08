@@ -1,0 +1,108 @@
+{
+  "tool": "bandit",
+  "version": "1.9.4",
+  "command": "bandit.exe -r 实验4\\project\\waimai -f json -o 实验4\\analyze\\bandit\\bandit.json（cwd=实验4\\project，PYTHONPATH=实验4\\project）",
+  "scan_time": "2026-12-09T02:47:23+08:00",
+  "target": "project/waimai（55 个 .py + infra/planted_flaws.py）",
+  "findings": [
+    {
+      "id": "B-001",
+      "file": "waimai/app.py",
+      "line": 85,
+      "rule": "B110",
+      "cwe": null,
+      "message": "Try, Except, Pass detected.",
+      "planted_defect_id": null,
+      "classification": "FP",
+      "reason": "异常钩子内的兜底 `except Exception: pass`（防止处理异常的路径二次崩溃，且已有 pylint disable=broad-exception-caught），不构成安全缺陷 → 误报（代码风格项）。"
+    },
+    {
+      "id": "B-002",
+      "file": "waimai/data/repositories.py",
+      "line": 56,
+      "rule": "B608",
+      "cwe": "CWE-89",
+      "message": "Possible SQL injection vector through string-based query construction.",
+      "planted_defect_id": null,
+      "classification": "FP",
+      "reason": "INSERT 语句的表名/列名来自仓储方法传入的代码内部常量字典，值全部走命名参数 `:name` 绑定，无任何用户输入拼进 SQL → 误报（B608 只看字符串拼接形态）。"
+    },
+    {
+      "id": "B-003",
+      "file": "waimai/data/repositories.py",
+      "line": 64,
+      "rule": "B608",
+      "cwe": "CWE-89",
+      "message": "Possible SQL injection vector through string-based query construction.",
+      "planted_defect_id": null,
+      "classification": "FP",
+      "reason": "UPDATE 语句同上：表名/列名来自内部常量，`WHERE {key} = :__key` 的 key 由调用方代码固定，值均参数化 → 误报。"
+    },
+    {
+      "id": "B-004",
+      "file": "waimai/data/repositories.py",
+      "line": 158,
+      "rule": "B608",
+      "cwe": "CWE-89",
+      "message": "Possible SQL injection vector through string-based query construction.",
+      "planted_defect_id": null,
+      "classification": "FP",
+      "reason": "f-string 只拼 `?` 占位符个数（`_placeholders(len(ACTIVE_STATUSES))`），状态值全部由 `?` 参数绑定 → 误报。"
+    },
+    {
+      "id": "B-005",
+      "file": "waimai/data/repositories.py",
+      "line": 240,
+      "rule": "B608",
+      "cwe": "CWE-89",
+      "message": "Possible SQL injection vector through string-based query construction.",
+      "planted_defect_id": null,
+      "classification": "FP",
+      "reason": "WHERE 子句由硬编码条件串（`shop_id = ?`、`category = ?` 等）用 ` AND ` 拼成，所有用户输入均绑定参数 → 误报。"
+    },
+    {
+      "id": "B-006",
+      "file": "waimai/infra/planted_flaws.py",
+      "line": 13,
+      "rule": "B403",
+      "cwe": null,
+      "message": "Consider possible security implications associated with pickle module.",
+      "planted_defect_id": null,
+      "classification": "FP",
+      "reason": "仅提示「导入 pickle 有安全含义」，import 语句本身不是缺陷（真正风险在 L63 的 pickle.loads，已由 B301 单独报告）→ 低价值噪声，判误报。"
+    },
+    {
+      "id": "B-007",
+      "file": "waimai/infra/planted_flaws.py",
+      "line": 17,
+      "rule": "B404",
+      "cwe": null,
+      "message": "Consider possible security implications associated with the subprocess module.",
+      "planted_defect_id": null,
+      "classification": "FP",
+      "reason": "仅提示「导入 subprocess 有安全含义」，import 本身不是缺陷（真正风险在 L32 的 shell=True，已由 B602 单独报告）→ 低价值噪声，判误报。"
+    },
+    {
+      "id": "B-014",
+      "file": "waimai/seed.py",
+      "line": 98,
+      "rule": "B608",
+      "cwe": "CWE-89",
+      "message": "Possible SQL injection vector through string-based query construction.",
+      "planted_defect_id": null,
+      "classification": "FP",
+      "reason": "`DELETE FROM {table}` 的表名来自模块常量元组 `_DEMO_TABLES`（代码固定 6 张业务表），无外部输入 → 误报。"
+    },
+    {
+      "id": "B-015",
+      "file": "waimai/ui/login_window.py",
+      "line": 34,
+      "rule": "B105",
+      "cwe": null,
+      "message": "Possible hardcoded password: '密码需 8~32 位，且同时包含字母和数字'",
+      "planted_defect_id": null,
+      "classification": "FP",
+      "reason": "`PASSWORD_HINT = \"密码需 8~32 位，且同时包含字母和数字\"` 是密码规则提示文本，被 Bandit 当作口令字面量 → 误报（规则只看字符串内容/变量名）。"
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+﻿D:\my NJU class\Grade 3\软件工程\实验4\analyze\crosshair\planted_flaws_spec.py:80: error: ZeroDivisionError:  when calling average_cents(0, 0)

@@ -1,0 +1,8 @@
+{
+  "tool": "pylint",
+  "version": "3.3.9",
+  "command": "pylint.exe waimai --output-format=json --jobs=1 --persistent=no（cwd=实验4\\project，PYTHONPATH=实验4\\project）",
+  "scan_time": "2026-12-09T02:49:30+08:00",
+  "target": "project/waimai（含 planted_flaws.py）",
+  "findings": []
+}

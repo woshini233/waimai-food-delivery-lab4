@@ -1,0 +1,20 @@
+{
+  "tool": "pylint",
+  "version": "3.3.9",
+  "command": "pylint.exe waimai --output-format=json --jobs=1 --persistent=no（cwd=实验4\\project，PYTHONPATH=实验4\\project）",
+  "scan_time": "2026-12-09T02:49:30+08:00",
+  "target": "project/waimai（含 planted_flaws.py）",
+  "findings": [
+    {
+      "id": "P-001",
+      "file": "waimai/infra/planted_flaws.py",
+      "line": 30,
+      "rule": "W1510/subprocess-run-check",
+      "cwe": "CWE-252",
+      "message": "'subprocess.run' used without explicitly defining the value for 'check'.",
+      "planted_defect_id": "P2",
+      "classification": "TP",
+      "reason": "真实缺陷：`subprocess.run` 未显式 `check`，返回码被忽略（CWE-252）；但它只是 P2 的相邻问题，并未识别出 CWE-78 命令注入语义，故 CWE-78 仍计 Pylint 漏报。"
+    }
+  ]
+}

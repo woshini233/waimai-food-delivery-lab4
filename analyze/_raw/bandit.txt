@@ -1,0 +1,200 @@
+﻿bandit.exe : [main]	INFO	profile include tests: None
+所在位置 行:5 字符: 1
++ & "F:\lab4-tools\Scripts\bandit.exe" -r "$root\project\waimai" -f txt ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ([main]	INFO	profile include tests: None:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+[main]	INFO	profile exclude tests: None
+[main]	INFO	cli include tests: None
+[main]	INFO	cli exclude tests: None
+[main]	INFO	running on Python 3.12.6
+Working... ---------------------------------------- 100% 0:00:00
+Run started:2026-12-08 18:47:25.551152+00:00
+
+Test results:
+>> Issue: [B110:try_except_pass] Try, Except, Pass detected.
+   Severity: Low   Confidence: High
+   CWE: CWE-703 (https://cwe.mitre.org/data/definitions/703.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b110_try_except_pass.html
+   Location: D:\my NJU class\Grade 3\�������\ʵ��4\project\waimai\app.py:85:8
+84	            )
+85	        except Exception:  # pylint: disable=broad-exception-caught
+86	            pass
+87	
+
+--------------------------------------------------
+>> Issue: [B608:hardcoded_sql_expressions] Possible SQL injection vector through string-based query construction.
+   Severity: Medium   Confidence: Low
+   CWE: CWE-89 (https://cwe.mitre.org/data/definitions/89.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b608_hardcoded_sql_expressions.html
+   Location: D:\my NJU class\Grade 3\�������\ʵ��4\project\waimai\data\repositories.py:56:12
+55	    marks = ", ".join(f":{name}" for name in columns)
+56	    sql = f"INSERT INTO {table} ({names}) VALUES ({marks})"
+57	    return db.insert(sql, columns)
+
+--------------------------------------------------
+>> Issue: [B608:hardcoded_sql_expressions] Possible SQL injection vector through string-based query construction.
+   Severity: Medium   Confidence: Low
+   CWE: CWE-89 (https://cwe.mitre.org/data/definitions/89.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b608_hardcoded_sql_expressions.html
+   Location: D:\my NJU class\Grade 3\�������\ʵ��4\project\waimai\data\repositories.py:64:12
+63	    assignments = ", ".join(f"{name} = :{name}" for name in columns)
+64	    sql = f"UPDATE {table} SET {assignments} WHERE {key} = :__key"
+65	    params = dict(columns)
+
+--------------------------------------------------
+>> Issue: [B608:hardcoded_sql_expressions] Possible SQL injection vector through string-based query construction.
+   Severity: Medium   Confidence: Low
+   CWE: CWE-89 (https://cwe.mitre.org/data/definitions/89.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b608_hardcoded_sql_expressions.html
+   Location: D:\my NJU class\Grade 3\�������\ʵ��4\project\waimai\data\repositories.py:158:15
+157	            return 0
+158	        sql = ("SELECT COUNT(*) FROM orders WHERE courier_id = ? "
+159	               f"AND status IN ({_placeholders(len(ACTIVE_STATUSES))})")
+160	        return int(self._db.scalar(sql, (courier_pk, *ACTIVE_STATUSES), default=0))
+
+--------------------------------------------------
+>> Issue: [B608:hardcoded_sql_expressions] Possible SQL injection vector through string-based query construction.
+   Severity: Medium   Confidence: Low
+   CWE: CWE-89 (https://cwe.mitre.org/data/definitions/89.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b608_hardcoded_sql_expressions.html
+   Location: D:\my NJU class\Grade 3\�������\ʵ��4\project\waimai\data\repositories.py:240:16
+239	            params.append(category)
+240	        sql = f"SELECT * FROM dishes WHERE {' AND '.join(conditions)} ORDER BY category, id"
+241	        return [mappers.dish_from_row(row) for row in self._db.query_all(sql, params)]
+
+--------------------------------------------------
+>> Issue: [B403:blacklist] Consider possible security implications associated with pickle module.
+   Severity: Low   Confidence: High
+   CWE: CWE-502 (https://cwe.mitre.org/data/definitions/502.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/blacklists/blacklist_imports.html#b403-import-pickle
+   Location: D:\my NJU class\Grade 3\�������\ʵ��4\project\waimai\infra\planted_flaws.py:13:0
+12	import os
+13	import pickle
+14	import random
+
+--------------------------------------------------
+>> Issue: [B404:blacklist] Consider possible security implications associated with the subprocess module.
+   Severity: Low   Confidence: High
+   CWE: CWE-78 (https://cwe.mitre.org/data/definitions/78.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/blacklists/blacklist_imports.html#b404-import-subprocess
+   Location: D:\my NJU class\Grade 3\�������\ʵ��4\project\waimai\infra\planted_flaws.py:17:0
+16	import string
+17	import subprocess
+18	
+
+--------------------------------------------------
+>> Issue: [B608:hardcoded_sql_expressions] Possible SQL injection vector through string-based query construction.
+   Severity: Medium   Confidence: Low
+   CWE: CWE-89 (https://cwe.mitre.org/data/definitions/89.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b608_hardcoded_sql_expressions.html
+   Location: D:\my NJU class\Grade 3\�������\ʵ��4\project\waimai\infra\planted_flaws.py:23:12
+22	    """���û�����ѯ�û�������ʹ���ַ���ƴ�� SQL����"""
+23	    sql = f"SELECT id, username, password_hash FROM users WHERE username = '{username}'"
+24	    return conn.execute(sql).fetchall()
+
+--------------------------------------------------
+>> Issue: [B602:subprocess_popen_with_shell_equals_true] subprocess call with shell=True identified, security issue.
+   Severity: High   Confidence: High
+   CWE: CWE-78 (https://cwe.mitre.org/data/definitions/78.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b602_subprocess_popen_with_shell_equals_true.html
+   Location: D:\my NJU class\Grade 3\�������\ʵ��4\project\waimai\infra\planted_flaws.py:32:16
+31	        f"ping -n 1 {host}",
+32	        shell=True,
+33	        capture_output=True,
+34	        text=True,
+35	    )
+36	    return completed.stdout
+37	
+38	
+
+--------------------------------------------------
+>> Issue: [B324:hashlib] Use of weak MD5 hash for security. Consider usedforsecurity=False
+   Severity: High   Confidence: High
+   CWE: CWE-327 (https://cwe.mitre.org/data/definitions/327.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b324_hashlib.html
+   Location: D:\my NJU class\Grade 3\�������\ʵ��4\project\waimai\infra\planted_flaws.py:50:11
+49	    """���ݾɿ�Ŀ���ժҪ������ʹ���ѱ����Ƶ� MD5����"""
+50	    return hashlib.md5(password.encode("utf-8")).hexdigest()
+51	
+
+--------------------------------------------------
+>> Issue: [B311:blacklist] Standard pseudo-random generators are not suitable for security/cryptographic purposes.
+   Severity: Low   Confidence: High
+   CWE: CWE-330 (https://cwe.mitre.org/data/definitions/330.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/blacklists/blacklist_calls.html#b311-random
+   Location: D:\my NJU class\Grade 3\�������\ʵ��4\project\waimai\infra\planted_flaws.py:57:19
+56	    alphabet = string.digits
+57	    return "".join(random.choice(alphabet) for _ in range(length))
+58	
+
+--------------------------------------------------
+>> Issue: [B301:blacklist] Pickle and modules that wrap it can be unsafe when used to deserialize untrusted data, possible security issue.
+   Severity: Medium   Confidence: High
+   CWE: CWE-502 (https://cwe.mitre.org/data/definitions/502.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/blacklists/blacklist_calls.html#b301-pickle
+   Location: D:\my NJU class\Grade 3\�������\ʵ��4\project\waimai\infra\planted_flaws.py:63:11
+62	    """�ָ��Ự���󣨹���Բ���������ʹ�� pickle����"""
+63	    return pickle.loads(blob)
+64	
+
+--------------------------------------------------
+>> Issue: [B105:hardcoded_password_string] Possible hardcoded password: 'Passw0rd'
+   Severity: Low   Confidence: Medium
+   CWE: CWE-259 (https://cwe.mitre.org/data/definitions/259.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b105_hardcoded_password_string.html
+   Location: D:\my NJU class\Grade 3\�������\ʵ��4\project\waimai\seed.py:24:16
+23	
+24	DEMO_PASSWORD = "Passw0rd"
+25	
+
+--------------------------------------------------
+>> Issue: [B608:hardcoded_sql_expressions] Possible SQL injection vector through string-based query construction.
+   Severity: Medium   Confidence: Medium
+   CWE: CWE-89 (https://cwe.mitre.org/data/definitions/89.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b608_hardcoded_sql_expressions.html
+   Location: D:\my NJU class\Grade 3\�������\ʵ��4\project\waimai\seed.py:98:34
+97	        for table in _DEMO_TABLES:
+98	            services.db.execute(f"DELETE FROM {table}")
+99	
+
+--------------------------------------------------
+>> Issue: [B105:hardcoded_password_string] Possible hardcoded password: '������ 8~32 λ����ͬʱ������ĸ������'
+   Severity: Low   Confidence: Medium
+   CWE: CWE-259 (https://cwe.mitre.org/data/definitions/259.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b105_hardcoded_password_string.html
+   Location: D:\my NJU class\Grade 3\�������\ʵ��4\project\waimai\ui\login_window.py:34:16
+33	#: ���������ʾ���� ``domain.rules.PASSWORD_PATTERN`` ���İ�����һ�£���
+34	PASSWORD_HINT = "������ 8~32 λ����ͬʱ������ĸ������"
+35	
+
+--------------------------------------------------
+>> Issue: [B105:hardcoded_password_string] Possible hardcoded password: 'Passw0rd'
+   Severity: Low   Confidence: Medium
+   CWE: CWE-259 (https://cwe.mitre.org/data/definitions/259.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/plugins/b105_hardcoded_password_string.html
+   Location: D:\my NJU class\Grade 3\�������\ʵ��4\project\waimai\ui\pages\admin_accounts.py:48:19
+47	]
+48	DEFAULT_PASSWORD = "Passw0rd"
+49	
+
+--------------------------------------------------
+
+Code scanned:
+	Total lines of code: 10159
+	Total lines skipped (#nosec): 0
+	Total potential issues skipped due to specifically being disabled (e.g., #nosec BXXX): 0
+
+Run metrics:
+	Total issues (by severity):
+		Undefined: 0
+		Low: 7
+		Medium: 7
+		High: 2
+	Total issues (by confidence):
+		Undefined: 0
+		Low: 5
+		Medium: 4
+		High: 7
+Files skipped (0):

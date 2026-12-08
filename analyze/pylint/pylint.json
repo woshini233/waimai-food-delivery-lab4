@@ -1,0 +1,15 @@
+﻿[
+    {
+        "type": "warning",
+        "module": "waimai.infra.planted_flaws",
+        "obj": "ping_host",
+        "line": 30,
+        "column": 16,
+        "endLine": 35,
+        "endColumn": 5,
+        "path": "waimai\\infra\\planted_flaws.py",
+        "symbol": "subprocess-run-check",
+        "message": "'subprocess.run' used without explicitly defining the value for 'check'.",
+        "message-id": "W1510"
+    }
+]

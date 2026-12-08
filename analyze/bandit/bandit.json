@@ -1,0 +1,1076 @@
+{
+  "errors": [],
+  "generated_at": "2026-12-08T18:47:23Z",
+  "metrics": {
+    "D:\\my NJU class\\Grade 3\\\u8f6f\u4ef6\u5de5\u7a0b\\\u5b9e\u9a8c4\\project\\waimai\\__init__.py": {
+      "CONFIDENCE.HIGH": 0,
+      "CONFIDENCE.LOW": 0,
+      "CONFIDENCE.MEDIUM": 0,
+      "CONFIDENCE.UNDEFINED": 0,
+      "SEVERITY.HIGH": 0,
+      "SEVERITY.LOW": 0,
+      "SEVERITY.MEDIUM": 0,
+      "SEVERITY.UNDEFINED": 0,
+      "loc": 11,
+      "nosec": 0,
+      "skipped_tests": 0
+    },
+    "D:\\my NJU class\\Grade 3\\\u8f6f\u4ef6\u5de5\u7a0b\\\u5b9e\u9a8c4\\project\\waimai\\__main__.py": {
+      "CONFIDENCE.HIGH": 0,
+      "CONFIDENCE.LOW": 0,
+      "CONFIDENCE.MEDIUM": 0,
+      "CONFIDENCE.UNDEFINED": 0,
+      "SEVERITY.HIGH": 0,
+      "SEVERITY.LOW": 0,
+      "SEVERITY.MEDIUM": 0,
+      "SEVERITY.UNDEFINED": 0,
+      "loc": 4,
+      "nosec": 0,
+      "skipped_tests": 0
+    },
+    "D:\\my NJU class\\Grade 3\\\u8f6f\u4ef6\u5de5\u7a0b\\\u5b9e\u9a8c4\\project\\waimai\\app.py": {
+      "CONFIDENCE.HIGH": 1,
+      "CONFIDENCE.LOW": 0,
+      "CONFIDENCE.MEDIUM": 0,
+      "CONFIDENCE.UNDEFINED": 0,
+      "SEVERITY.HIGH": 0,
+      "SEVERITY.LOW": 1,
+      "SEVERITY.MEDIUM": 0,
+      "SEVERITY.UNDEFINED": 0,
+      "loc": 91,
+      "nosec": 0,
+      "skipped_tests": 0
+    },
+    "D:\\my NJU class\\Grade 3\\\u8f6f\u4ef6\u5de5\u7a0b\\\u5b9e\u9a8c4\\project\\waimai\\data\\__init__.py": {
+      "CONFIDENCE.HIGH": 0,
+      "CONFIDENCE.LOW": 0,
+      "CONFIDENCE.MEDIUM": 0,
+      "CONFIDENCE.UNDEFINED": 0,
+      "SEVERITY.HIGH": 0,
+      "SEVERITY.LOW": 0,
+      "SEVERITY.MEDIUM": 0,
+      "SEVERITY.UNDEFINED": 0,
+      "loc": 38,
+      "nosec": 0,
+      "skipped_tests": 0
+    },
+    "D:\\my NJU class\\Grade 3\\\u8f6f\u4ef6\u5de5\u7a0b\\\u5b9e\u9a8c4\\project\\waimai\\data\\database.py": {
+      "CONFIDENCE.HIGH": 0,
+      "CONFIDENCE.LOW": 0,
+      "CONFIDENCE.MEDIUM": 0,
+      "CONFIDENCE.UNDEFINED": 0,
+      "SEVERITY.HIGH": 0,
+      "SEVERITY.LOW": 0,
+      "SEVERITY.MEDIUM": 0,
+      "SEVERITY.UNDEFINED": 0,
+      "loc": 122,
+      "nosec": 0,
+      "skipped_tests": 0
+    },
+    "D:\\my NJU class\\Grade 3\\\u8f6f\u4ef6\u5de5\u7a0b\\\u5b9e\u9a8c4\\project\\waimai\\data\\mappers.py": {
+      "CONFIDENCE.HIGH": 0,
+      "CONFIDENCE.LOW": 0,
+      "CONFIDENCE.MEDIUM": 0,
+      "CONFIDENCE.UNDEFINED": 0,
+      "SEVERITY.HIGH": 0,
+      "SEVERITY.LOW": 0,
+      "SEVERITY.MEDIUM": 0,
+      "SEVERITY.UNDEFINED": 0,
+      "loc": 517,
+      "nosec": 0,
+      "skipped_tests": 0
+    },
+    "D:\\my NJU class\\Grade 3\\\u8f6f\u4ef6\u5de5\u7a0b\\\u5b9e\u9a8c4\\project\\waimai\\data\\repositories.py": {
+      "CONFIDENCE.HIGH": 0,
+      "CONFIDENCE.LOW": 4,
+      "CONFIDENCE.MEDIUM": 0,
+      "CONFIDENCE.UNDEFINED": 0,
+      "SEVERITY.HIGH": 0,
+      "SEVERITY.LOW": 0,
+      "SEVERITY.MEDIUM": 4,
+      "SEVERITY.UNDEFINED": 0,
+      "loc": 764,
+      "nosec": 0,
+      "skipped_tests": 0
+    },
+    "D:\\my NJU class\\Grade 3\\\u8f6f\u4ef6\u5de5\u7a0b\\\u5b9e\u9a8c4\\project\\waimai\\domain\\__init__.py": {
+      "CONFIDENCE.HIGH": 0,
+      "CONFIDENCE.LOW": 0,
+      "CONFIDENCE.MEDIUM": 0,
+      "CONFIDENCE.UNDEFINED": 0,
+      "SEVERITY.HIGH": 0,
+      "SEVERITY.LOW": 0,
+      "SEVERITY.MEDIUM": 0,
+      "SEVERITY.UNDEFINED": 0,
+      "loc": 91,
+      "nosec": 0,
+      "skipped_tests": 0
+    },
+    "D:\\my NJU class\\Grade 3\\\u8f6f\u4ef6\u5de5\u7a0b\\\u5b9e\u9a8c4\\project\\waimai\\domain\\config_spec.py": {
+      "CONFIDENCE.HIGH": 0,
+      "CONFIDENCE.LOW": 0,
+      "CONFIDENCE.MEDIUM": 0,
+      "CONFIDENCE.UNDEFINED": 0,
+      "SEVERITY.HIGH": 0,
+      "SEVERITY.LOW": 0,
+      "SEVERITY.MEDIUM": 0,
+      "SEVERITY.UNDEFINED": 0,
+      "loc": 29,
+      "nosec": 0,
+      "skipped_tests": 0
+    },
+    "D:\\my NJU class\\Grade 3\\\u8f6f\u4ef6\u5de5\u7a0b\\\u5b9e\u9a8c4\\project\\waimai\\domain\\entities.py": {
+      "CONFIDENCE.HIGH": 0,
+      "CONFIDENCE.LOW": 0,
+      "CONFIDENCE.MEDIUM": 0,
+      "CONFIDENCE.UNDEFINED": 0,
+      "SEVERITY.HIGH": 0,
+      "SEVERITY.LOW": 0,
+      "SEVERITY.MEDIUM": 0,
+      "SEVERITY.UNDEFINED": 0,
+      "loc": 515,
+      "nosec": 0,
+      "skipped_tests": 0
+    },
+    "D:\\my NJU class\\Grade 3\\\u8f6f\u4ef6\u5de5\u7a0b\\\u5b9e\u9a8c4\\project\\waimai\\domain\\enums.py": {
+      "CONFIDENCE.HIGH": 0,
+      "CONFIDENCE.LOW": 0,
+      "CONFIDENCE.MEDIUM": 0,
+      "CONFIDENCE.UNDEFINED": 0,
+      "SEVERITY.HIGH": 0,
+      "SEVERITY.LOW": 0,
+      "SEVERITY.MEDIUM": 0,
+      "SEVERITY.UNDEFINED": 0,
+      "loc": 123,
+      "nosec": 0,
+      "skipped_tests": 0
+    },
+    "D:\\my NJU class\\Grade 3\\\u8f6f\u4ef6\u5de5\u7a0b\\\u5b9e\u9a8c4\\project\\waimai\\domain\\errors.py": {
+      "CONFIDENCE.HIGH": 0,
+      "CONFIDENCE.LOW": 0,
+      "CONFIDENCE.MEDIUM": 0,
+      "CONFIDENCE.UNDEFINED": 0,
+      "SEVERITY.HIGH": 0,
+      "SEVERITY.LOW": 0,
+      "SEVERITY.MEDIUM": 0,
+      "SEVERITY.UNDEFINED": 0,
+      "loc": 43,
+      "nosec": 0,
+      "skipped_tests": 0
+    },
+    "D:\\my NJU class\\Grade 3\\\u8f6f\u4ef6\u5de5\u7a0b\\\u5b9e\u9a8c4\\project\\waimai\\domain\\rules.py": {
+      "CONFIDENCE.HIGH": 0,
+      "CONFIDENCE.LOW": 0,
+      "CONFIDENCE.MEDIUM": 0,
+      "CONFIDENCE.UNDEFINED": 0,
+      "SEVERITY.HIGH": 0,
+      "SEVERITY.LOW": 0,
+      "SEVERITY.MEDIUM": 0,
+      "SEVERITY.UNDEFINED": 0,
+      "loc": 166,
+      "nosec": 0,
+      "skipped_tests": 0
+    },
+    "D:\\my NJU class\\Grade 3\\\u8f6f\u4ef6\u5de5\u7a0b\\\u5b9e\u9a8c4\\project\\waimai\\domain\\state_machine.py": {
+      "CONFIDENCE.HIGH": 0,
+      "CONFIDENCE.LOW": 0,
+      "CONFIDENCE.MEDIUM": 0,
+      "CONFIDENCE.UNDEFINED": 0,
+      "SEVERITY.HIGH": 0,
+      "SEVERITY.LOW": 0,
+      "SEVERITY.MEDIUM": 0,
+      "SEVERITY.UNDEFINED": 0,
+      "loc": 328,
+      "nosec": 0,
+      "skipped_tests": 0
+    },
+    "D:\\my NJU class\\Grade 3\\\u8f6f\u4ef6\u5de5\u7a0b\\\u5b9e\u9a8c4\\project\\waimai\\infra\\__init__.py": {
+      "CONFIDENCE.HIGH": 0,
+      "CONFIDENCE.LOW": 0,
+      "CONFIDENCE.MEDIUM": 0,
+      "CONFIDENCE.UNDEFINED": 0,
+      "SEVERITY.HIGH": 0,
+      "SEVERITY.LOW": 0,
+      "SEVERITY.MEDIUM": 0,
+      "SEVERITY.UNDEFINED": 0,
+      "loc": 17,
+      "nosec": 0,
+      "skipped_tests": 0
+    },
+    "D:\\my NJU class\\Grade 3\\\u8f6f\u4ef6\u5de5\u7a0b\\\u5b9e\u9a8c4\\project\\waimai\\infra\\clock.py": {
+      "CONFIDENCE.HIGH": 0,
+      "CONFIDENCE.LOW": 0,
+      "CONFIDENCE.MEDIUM": 0,
+      "CONFIDENCE.UNDEFINED": 0,
+      "SEVERITY.HIGH": 0,
+      "SEVERITY.LOW": 0,
+      "SEVERITY.MEDIUM": 0,
+      "SEVERITY.UNDEFINED": 0,
+      "loc": 47,
+      "nosec": 0,
+      "skipped_tests": 0
+    },
+    "D:\\my NJU class\\Grade 3\\\u8f6f\u4ef6\u5de5\u7a0b\\\u5b9e\u9a8c4\\project\\waimai\\infra\\config.py": {
+      "CONFIDENCE.HIGH": 0,
+      "CONFIDENCE.LOW": 0,
+      "CONFIDENCE.MEDIUM": 0,
+      "CONFIDENCE.UNDEFINED": 0,
+      "SEVERITY.HIGH": 0,
+      "SEVERITY.LOW": 0,
+      "SEVERITY.MEDIUM": 0,
+      "SEVERITY.UNDEFINED": 0,
+      "loc": 32,
+      "nosec": 0,
+      "skipped_tests": 0
+    },
+    "D:\\my NJU class\\Grade 3\\\u8f6f\u4ef6\u5de5\u7a0b\\\u5b9e\u9a8c4\\project\\waimai\\infra\\ids.py": {
+      "CONFIDENCE.HIGH": 0,
+      "CONFIDENCE.LOW": 0,
+      "CONFIDENCE.MEDIUM": 0,
+      "CONFIDENCE.UNDEFINED": 0,
+      "SEVERITY.HIGH": 0,
+      "SEVERITY.LOW": 0,
+      "SEVERITY.MEDIUM": 0,
+      "SEVERITY.UNDEFINED": 0,
+      "loc": 53,
+      "nosec": 0,
+      "skipped_tests": 0
+    },
+    "D:\\my NJU class\\Grade 3\\\u8f6f\u4ef6\u5de5\u7a0b\\\u5b9e\u9a8c4\\project\\waimai\\infra\\payment.py": {
+      "CONFIDENCE.HIGH": 0,
+      "CONFIDENCE.LOW": 0,
+      "CONFIDENCE.MEDIUM": 0,
+      "CONFIDENCE.UNDEFINED": 0,
+      "SEVERITY.HIGH": 0,
+      "SEVERITY.LOW": 0,
+      "SEVERITY.MEDIUM": 0,
+      "SEVERITY.UNDEFINED": 0,
+      "loc": 62,
+      "nosec": 0,
+      "skipped_tests": 0
+    },
+    "D:\\my NJU class\\Grade 3\\\u8f6f\u4ef6\u5de5\u7a0b\\\u5b9e\u9a8c4\\project\\waimai\\infra\\planted_flaws.py": {
+      "CONFIDENCE.HIGH": 6,
+      "CONFIDENCE.LOW": 1,
+      "CONFIDENCE.MEDIUM": 0,
+      "CONFIDENCE.UNDEFINED": 0,
+      "SEVERITY.HIGH": 2,
+      "SEVERITY.LOW": 3,
+      "SEVERITY.MEDIUM": 2,
+      "SEVERITY.UNDEFINED": 0,
+      "loc": 49,
+      "nosec": 0,
+      "skipped_tests": 0
+    },
+    "D:\\my NJU class\\Grade 3\\\u8f6f\u4ef6\u5de5\u7a0b\\\u5b9e\u9a8c4\\project\\waimai\\infra\\security.py": {
+      "CONFIDENCE.HIGH": 0,
+      "CONFIDENCE.LOW": 0,
+      "CONFIDENCE.MEDIUM": 0,
+      "CONFIDENCE.UNDEFINED": 0,
+      "SEVERITY.HIGH": 0,
+      "SEVERITY.LOW": 0,
+      "SEVERITY.MEDIUM": 0,
+      "SEVERITY.UNDEFINED": 0,
+      "loc": 41,
+      "nosec": 0,
+      "skipped_tests": 0
+    },
+    "D:\\my NJU class\\Grade 3\\\u8f6f\u4ef6\u5de5\u7a0b\\\u5b9e\u9a8c4\\project\\waimai\\ports.py": {
+      "CONFIDENCE.HIGH": 0,
+      "CONFIDENCE.LOW": 0,
+      "CONFIDENCE.MEDIUM": 0,
+      "CONFIDENCE.UNDEFINED": 0,
+      "SEVERITY.HIGH": 0,
+      "SEVERITY.LOW": 0,
+      "SEVERITY.MEDIUM": 0,
+      "SEVERITY.UNDEFINED": 0,
+      "loc": 95,
+      "nosec": 0,
+      "skipped_tests": 0
+    },
+    "D:\\my NJU class\\Grade 3\\\u8f6f\u4ef6\u5de5\u7a0b\\\u5b9e\u9a8c4\\project\\waimai\\seed.py": {
+      "CONFIDENCE.HIGH": 0,
+      "CONFIDENCE.LOW": 0,
+      "CONFIDENCE.MEDIUM": 2,
+      "CONFIDENCE.UNDEFINED": 0,
+      "SEVERITY.HIGH": 0,
+      "SEVERITY.LOW": 1,
+      "SEVERITY.MEDIUM": 1,
+      "SEVERITY.UNDEFINED": 0,
+      "loc": 250,
+      "nosec": 0,
+      "skipped_tests": 0
+    },
+    "D:\\my NJU class\\Grade 3\\\u8f6f\u4ef6\u5de5\u7a0b\\\u5b9e\u9a8c4\\project\\waimai\\services\\__init__.py": {
+      "CONFIDENCE.HIGH": 0,
+      "CONFIDENCE.LOW": 0,
+      "CONFIDENCE.MEDIUM": 0,
+      "CONFIDENCE.UNDEFINED": 0,
+      "SEVERITY.HIGH": 0,
+      "SEVERITY.LOW": 0,
+      "SEVERITY.MEDIUM": 0,
+      "SEVERITY.UNDEFINED": 0,
+      "loc": 7,
+      "nosec": 0,
+      "skipped_tests": 0
+    },
+    "D:\\my NJU class\\Grade 3\\\u8f6f\u4ef6\u5de5\u7a0b\\\u5b9e\u9a8c4\\project\\waimai\\services\\aftersale_service.py": {
+      "CONFIDENCE.HIGH": 0,
+      "CONFIDENCE.LOW": 0,
+      "CONFIDENCE.MEDIUM": 0,
+      "CONFIDENCE.UNDEFINED": 0,
+      "SEVERITY.HIGH": 0,
+      "SEVERITY.LOW": 0,
+      "SEVERITY.MEDIUM": 0,
+      "SEVERITY.UNDEFINED": 0,
+      "loc": 249,
+      "nosec": 0,
+      "skipped_tests": 0
+    },
+    "D:\\my NJU class\\Grade 3\\\u8f6f\u4ef6\u5de5\u7a0b\\\u5b9e\u9a8c4\\project\\waimai\\services\\auth_service.py": {
+      "CONFIDENCE.HIGH": 0,
+      "CONFIDENCE.LOW": 0,
+      "CONFIDENCE.MEDIUM": 0,
+      "CONFIDENCE.UNDEFINED": 0,
+      "SEVERITY.HIGH": 0,
+      "SEVERITY.LOW": 0,
+      "SEVERITY.MEDIUM": 0,
+      "SEVERITY.UNDEFINED": 0,
+      "loc": 193,
+      "nosec": 0,
+      "skipped_tests": 0
+    },
+    "D:\\my NJU class\\Grade 3\\\u8f6f\u4ef6\u5de5\u7a0b\\\u5b9e\u9a8c4\\project\\waimai\\services\\cart_service.py": {
+      "CONFIDENCE.HIGH": 0,
+      "CONFIDENCE.LOW": 0,
+      "CONFIDENCE.MEDIUM": 0,
+      "CONFIDENCE.UNDEFINED": 0,
+      "SEVERITY.HIGH": 0,
+      "SEVERITY.LOW": 0,
+      "SEVERITY.MEDIUM": 0,
+      "SEVERITY.UNDEFINED": 0,
+      "loc": 125,
+      "nosec": 0,
+      "skipped_tests": 0
+    },
+    "D:\\my NJU class\\Grade 3\\\u8f6f\u4ef6\u5de5\u7a0b\\\u5b9e\u9a8c4\\project\\waimai\\services\\catalog_service.py": {
+      "CONFIDENCE.HIGH": 0,
+      "CONFIDENCE.LOW": 0,
+      "CONFIDENCE.MEDIUM": 0,
+      "CONFIDENCE.UNDEFINED": 0,
+      "SEVERITY.HIGH": 0,
+      "SEVERITY.LOW": 0,
+      "SEVERITY.MEDIUM": 0,
+      "SEVERITY.UNDEFINED": 0,
+      "loc": 267,
+      "nosec": 0,
+      "skipped_tests": 0
+    },
+    "D:\\my NJU class\\Grade 3\\\u8f6f\u4ef6\u5de5\u7a0b\\\u5b9e\u9a8c4\\project\\waimai\\services\\config_service.py": {
+      "CONFIDENCE.HIGH": 0,
+      "CONFIDENCE.LOW": 0,
+      "CONFIDENCE.MEDIUM": 0,
+      "CONFIDENCE.UNDEFINED": 0,
+      "SEVERITY.HIGH": 0,
+      "SEVERITY.LOW": 0,
+      "SEVERITY.MEDIUM": 0,
+      "SEVERITY.UNDEFINED": 0,
+      "loc": 80,
+      "nosec": 0,
+      "skipped_tests": 0
+    },
+    "D:\\my NJU class\\Grade 3\\\u8f6f\u4ef6\u5de5\u7a0b\\\u5b9e\u9a8c4\\project\\waimai\\services\\container.py": {
+      "CONFIDENCE.HIGH": 0,
+      "CONFIDENCE.LOW": 0,
+      "CONFIDENCE.MEDIUM": 0,
+      "CONFIDENCE.UNDEFINED": 0,
+      "SEVERITY.HIGH": 0,
+      "SEVERITY.LOW": 0,
+      "SEVERITY.MEDIUM": 0,
+      "SEVERITY.UNDEFINED": 0,
+      "loc": 118,
+      "nosec": 0,
+      "skipped_tests": 0
+    },
+    "D:\\my NJU class\\Grade 3\\\u8f6f\u4ef6\u5de5\u7a0b\\\u5b9e\u9a8c4\\project\\waimai\\services\\dispatch_service.py": {
+      "CONFIDENCE.HIGH": 0,
+      "CONFIDENCE.LOW": 0,
+      "CONFIDENCE.MEDIUM": 0,
+      "CONFIDENCE.UNDEFINED": 0,
+      "SEVERITY.HIGH": 0,
+      "SEVERITY.LOW": 0,
+      "SEVERITY.MEDIUM": 0,
+      "SEVERITY.UNDEFINED": 0,
+      "loc": 207,
+      "nosec": 0,
+      "skipped_tests": 0
+    },
+    "D:\\my NJU class\\Grade 3\\\u8f6f\u4ef6\u5de5\u7a0b\\\u5b9e\u9a8c4\\project\\waimai\\services\\flow_service.py": {
+      "CONFIDENCE.HIGH": 0,
+      "CONFIDENCE.LOW": 0,
+      "CONFIDENCE.MEDIUM": 0,
+      "CONFIDENCE.UNDEFINED": 0,
+      "SEVERITY.HIGH": 0,
+      "SEVERITY.LOW": 0,
+      "SEVERITY.MEDIUM": 0,
+      "SEVERITY.UNDEFINED": 0,
+      "loc": 245,
+      "nosec": 0,
+      "skipped_tests": 0
+    },
+    "D:\\my NJU class\\Grade 3\\\u8f6f\u4ef6\u5de5\u7a0b\\\u5b9e\u9a8c4\\project\\waimai\\services\\order_service.py": {
+      "CONFIDENCE.HIGH": 0,
+      "CONFIDENCE.LOW": 0,
+      "CONFIDENCE.MEDIUM": 0,
+      "CONFIDENCE.UNDEFINED": 0,
+      "SEVERITY.HIGH": 0,
+      "SEVERITY.LOW": 0,
+      "SEVERITY.MEDIUM": 0,
+      "SEVERITY.UNDEFINED": 0,
+      "loc": 329,
+      "nosec": 0,
+      "skipped_tests": 0
+    },
+    "D:\\my NJU class\\Grade 3\\\u8f6f\u4ef6\u5de5\u7a0b\\\u5b9e\u9a8c4\\project\\waimai\\services\\report_service.py": {
+      "CONFIDENCE.HIGH": 0,
+      "CONFIDENCE.LOW": 0,
+      "CONFIDENCE.MEDIUM": 0,
+      "CONFIDENCE.UNDEFINED": 0,
+      "SEVERITY.HIGH": 0,
+      "SEVERITY.LOW": 0,
+      "SEVERITY.MEDIUM": 0,
+      "SEVERITY.UNDEFINED": 0,
+      "loc": 191,
+      "nosec": 0,
+      "skipped_tests": 0
+    },
+    "D:\\my NJU class\\Grade 3\\\u8f6f\u4ef6\u5de5\u7a0b\\\u5b9e\u9a8c4\\project\\waimai\\services\\scheduler.py": {
+      "CONFIDENCE.HIGH": 0,
+      "CONFIDENCE.LOW": 0,
+      "CONFIDENCE.MEDIUM": 0,
+      "CONFIDENCE.UNDEFINED": 0,
+      "SEVERITY.HIGH": 0,
+      "SEVERITY.LOW": 0,
+      "SEVERITY.MEDIUM": 0,
+      "SEVERITY.UNDEFINED": 0,
+      "loc": 108,
+      "nosec": 0,
+      "skipped_tests": 0
+    },
+    "D:\\my NJU class\\Grade 3\\\u8f6f\u4ef6\u5de5\u7a0b\\\u5b9e\u9a8c4\\project\\waimai\\services\\views.py": {
+      "CONFIDENCE.HIGH": 0,
+      "CONFIDENCE.LOW": 0,
+      "CONFIDENCE.MEDIUM": 0,
+      "CONFIDENCE.UNDEFINED": 0,
+      "SEVERITY.HIGH": 0,
+      "SEVERITY.LOW": 0,
+      "SEVERITY.MEDIUM": 0,
+      "SEVERITY.UNDEFINED": 0,
+      "loc": 57,
+      "nosec": 0,
+      "skipped_tests": 0
+    },
+    "D:\\my NJU class\\Grade 3\\\u8f6f\u4ef6\u5de5\u7a0b\\\u5b9e\u9a8c4\\project\\waimai\\ui\\__init__.py": {
+      "CONFIDENCE.HIGH": 0,
+      "CONFIDENCE.LOW": 0,
+      "CONFIDENCE.MEDIUM": 0,
+      "CONFIDENCE.UNDEFINED": 0,
+      "SEVERITY.HIGH": 0,
+      "SEVERITY.LOW": 0,
+      "SEVERITY.MEDIUM": 0,
+      "SEVERITY.UNDEFINED": 0,
+      "loc": 4,
+      "nosec": 0,
+      "skipped_tests": 0
+    },
+    "D:\\my NJU class\\Grade 3\\\u8f6f\u4ef6\u5de5\u7a0b\\\u5b9e\u9a8c4\\project\\waimai\\ui\\login_window.py": {
+      "CONFIDENCE.HIGH": 0,
+      "CONFIDENCE.LOW": 0,
+      "CONFIDENCE.MEDIUM": 1,
+      "CONFIDENCE.UNDEFINED": 0,
+      "SEVERITY.HIGH": 0,
+      "SEVERITY.LOW": 1,
+      "SEVERITY.MEDIUM": 0,
+      "SEVERITY.UNDEFINED": 0,
+      "loc": 305,
+      "nosec": 0,
+      "skipped_tests": 0
+    },
+    "D:\\my NJU class\\Grade 3\\\u8f6f\u4ef6\u5de5\u7a0b\\\u5b9e\u9a8c4\\project\\waimai\\ui\\main_window.py": {
+      "CONFIDENCE.HIGH": 0,
+      "CONFIDENCE.LOW": 0,
+      "CONFIDENCE.MEDIUM": 0,
+      "CONFIDENCE.UNDEFINED": 0,
+      "SEVERITY.HIGH": 0,
+      "SEVERITY.LOW": 0,
+      "SEVERITY.MEDIUM": 0,
+      "SEVERITY.UNDEFINED": 0,
+      "loc": 263,
+      "nosec": 0,
+      "skipped_tests": 0
+    },
+    "D:\\my NJU class\\Grade 3\\\u8f6f\u4ef6\u5de5\u7a0b\\\u5b9e\u9a8c4\\project\\waimai\\ui\\pages\\__init__.py": {
+      "CONFIDENCE.HIGH": 0,
+      "CONFIDENCE.LOW": 0,
+      "CONFIDENCE.MEDIUM": 0,
+      "CONFIDENCE.UNDEFINED": 0,
+      "SEVERITY.HIGH": 0,
+      "SEVERITY.LOW": 0,
+      "SEVERITY.MEDIUM": 0,
+      "SEVERITY.UNDEFINED": 0,
+      "loc": 5,
+      "nosec": 0,
+      "skipped_tests": 0
+    },
+    "D:\\my NJU class\\Grade 3\\\u8f6f\u4ef6\u5de5\u7a0b\\\u5b9e\u9a8c4\\project\\waimai\\ui\\pages\\admin_accounts.py": {
+      "CONFIDENCE.HIGH": 0,
+      "CONFIDENCE.LOW": 0,
+      "CONFIDENCE.MEDIUM": 1,
+      "CONFIDENCE.UNDEFINED": 0,
+      "SEVERITY.HIGH": 0,
+      "SEVERITY.LOW": 1,
+      "SEVERITY.MEDIUM": 0,
+      "SEVERITY.UNDEFINED": 0,
+      "loc": 239,
+      "nosec": 0,
+      "skipped_tests": 0
+    },
+    "D:\\my NJU class\\Grade 3\\\u8f6f\u4ef6\u5de5\u7a0b\\\u5b9e\u9a8c4\\project\\waimai\\ui\\pages\\admin_config.py": {
+      "CONFIDENCE.HIGH": 0,
+      "CONFIDENCE.LOW": 0,
+      "CONFIDENCE.MEDIUM": 0,
+      "CONFIDENCE.UNDEFINED": 0,
+      "SEVERITY.HIGH": 0,
+      "SEVERITY.LOW": 0,
+      "SEVERITY.MEDIUM": 0,
+      "SEVERITY.UNDEFINED": 0,
+      "loc": 91,
+      "nosec": 0,
+      "skipped_tests": 0
+    },
+    "D:\\my NJU class\\Grade 3\\\u8f6f\u4ef6\u5de5\u7a0b\\\u5b9e\u9a8c4\\project\\waimai\\ui\\pages\\admin_disputes.py": {
+      "CONFIDENCE.HIGH": 0,
+      "CONFIDENCE.LOW": 0,
+      "CONFIDENCE.MEDIUM": 0,
+      "CONFIDENCE.UNDEFINED": 0,
+      "SEVERITY.HIGH": 0,
+      "SEVERITY.LOW": 0,
+      "SEVERITY.MEDIUM": 0,
+      "SEVERITY.UNDEFINED": 0,
+      "loc": 216,
+      "nosec": 0,
+      "skipped_tests": 0
+    },
+    "D:\\my NJU class\\Grade 3\\\u8f6f\u4ef6\u5de5\u7a0b\\\u5b9e\u9a8c4\\project\\waimai\\ui\\pages\\admin_logs.py": {
+      "CONFIDENCE.HIGH": 0,
+      "CONFIDENCE.LOW": 0,
+      "CONFIDENCE.MEDIUM": 0,
+      "CONFIDENCE.UNDEFINED": 0,
+      "SEVERITY.HIGH": 0,
+      "SEVERITY.LOW": 0,
+      "SEVERITY.MEDIUM": 0,
+      "SEVERITY.UNDEFINED": 0,
+      "loc": 144,
+      "nosec": 0,
+      "skipped_tests": 0
+    },
+    "D:\\my NJU class\\Grade 3\\\u8f6f\u4ef6\u5de5\u7a0b\\\u5b9e\u9a8c4\\project\\waimai\\ui\\pages\\courier_workbench.py": {
+      "CONFIDENCE.HIGH": 0,
+      "CONFIDENCE.LOW": 0,
+      "CONFIDENCE.MEDIUM": 0,
+      "CONFIDENCE.UNDEFINED": 0,
+      "SEVERITY.HIGH": 0,
+      "SEVERITY.LOW": 0,
+      "SEVERITY.MEDIUM": 0,
+      "SEVERITY.UNDEFINED": 0,
+      "loc": 204,
+      "nosec": 0,
+      "skipped_tests": 0
+    },
+    "D:\\my NJU class\\Grade 3\\\u8f6f\u4ef6\u5de5\u7a0b\\\u5b9e\u9a8c4\\project\\waimai\\ui\\pages\\customer_aftersale.py": {
+      "CONFIDENCE.HIGH": 0,
+      "CONFIDENCE.LOW": 0,
+      "CONFIDENCE.MEDIUM": 0,
+      "CONFIDENCE.UNDEFINED": 0,
+      "SEVERITY.HIGH": 0,
+      "SEVERITY.LOW": 0,
+      "SEVERITY.MEDIUM": 0,
+      "SEVERITY.UNDEFINED": 0,
+      "loc": 179,
+      "nosec": 0,
+      "skipped_tests": 0
+    },
+    "D:\\my NJU class\\Grade 3\\\u8f6f\u4ef6\u5de5\u7a0b\\\u5b9e\u9a8c4\\project\\waimai\\ui\\pages\\customer_cart.py": {
+      "CONFIDENCE.HIGH": 0,
+      "CONFIDENCE.LOW": 0,
+      "CONFIDENCE.MEDIUM": 0,
+      "CONFIDENCE.UNDEFINED": 0,
+      "SEVERITY.HIGH": 0,
+      "SEVERITY.LOW": 0,
+      "SEVERITY.MEDIUM": 0,
+      "SEVERITY.UNDEFINED": 0,
+      "loc": 317,
+      "nosec": 0,
+      "skipped_tests": 0
+    },
+    "D:\\my NJU class\\Grade 3\\\u8f6f\u4ef6\u5de5\u7a0b\\\u5b9e\u9a8c4\\project\\waimai\\ui\\pages\\customer_home.py": {
+      "CONFIDENCE.HIGH": 0,
+      "CONFIDENCE.LOW": 0,
+      "CONFIDENCE.MEDIUM": 0,
+      "CONFIDENCE.UNDEFINED": 0,
+      "SEVERITY.HIGH": 0,
+      "SEVERITY.LOW": 0,
+      "SEVERITY.MEDIUM": 0,
+      "SEVERITY.UNDEFINED": 0,
+      "loc": 322,
+      "nosec": 0,
+      "skipped_tests": 0
+    },
+    "D:\\my NJU class\\Grade 3\\\u8f6f\u4ef6\u5de5\u7a0b\\\u5b9e\u9a8c4\\project\\waimai\\ui\\pages\\customer_order_detail.py": {
+      "CONFIDENCE.HIGH": 0,
+      "CONFIDENCE.LOW": 0,
+      "CONFIDENCE.MEDIUM": 0,
+      "CONFIDENCE.UNDEFINED": 0,
+      "SEVERITY.HIGH": 0,
+      "SEVERITY.LOW": 0,
+      "SEVERITY.MEDIUM": 0,
+      "SEVERITY.UNDEFINED": 0,
+      "loc": 500,
+      "nosec": 0,
+      "skipped_tests": 0
+    },
+    "D:\\my NJU class\\Grade 3\\\u8f6f\u4ef6\u5de5\u7a0b\\\u5b9e\u9a8c4\\project\\waimai\\ui\\pages\\customer_orders.py": {
+      "CONFIDENCE.HIGH": 0,
+      "CONFIDENCE.LOW": 0,
+      "CONFIDENCE.MEDIUM": 0,
+      "CONFIDENCE.UNDEFINED": 0,
+      "SEVERITY.HIGH": 0,
+      "SEVERITY.LOW": 0,
+      "SEVERITY.MEDIUM": 0,
+      "SEVERITY.UNDEFINED": 0,
+      "loc": 145,
+      "nosec": 0,
+      "skipped_tests": 0
+    },
+    "D:\\my NJU class\\Grade 3\\\u8f6f\u4ef6\u5de5\u7a0b\\\u5b9e\u9a8c4\\project\\waimai\\ui\\pages\\merchant_dishes.py": {
+      "CONFIDENCE.HIGH": 0,
+      "CONFIDENCE.LOW": 0,
+      "CONFIDENCE.MEDIUM": 0,
+      "CONFIDENCE.UNDEFINED": 0,
+      "SEVERITY.HIGH": 0,
+      "SEVERITY.LOW": 0,
+      "SEVERITY.MEDIUM": 0,
+      "SEVERITY.UNDEFINED": 0,
+      "loc": 327,
+      "nosec": 0,
+      "skipped_tests": 0
+    },
+    "D:\\my NJU class\\Grade 3\\\u8f6f\u4ef6\u5de5\u7a0b\\\u5b9e\u9a8c4\\project\\waimai\\ui\\pages\\merchant_shop.py": {
+      "CONFIDENCE.HIGH": 0,
+      "CONFIDENCE.LOW": 0,
+      "CONFIDENCE.MEDIUM": 0,
+      "CONFIDENCE.UNDEFINED": 0,
+      "SEVERITY.HIGH": 0,
+      "SEVERITY.LOW": 0,
+      "SEVERITY.MEDIUM": 0,
+      "SEVERITY.UNDEFINED": 0,
+      "loc": 149,
+      "nosec": 0,
+      "skipped_tests": 0
+    },
+    "D:\\my NJU class\\Grade 3\\\u8f6f\u4ef6\u5de5\u7a0b\\\u5b9e\u9a8c4\\project\\waimai\\ui\\pages\\merchant_stats.py": {
+      "CONFIDENCE.HIGH": 0,
+      "CONFIDENCE.LOW": 0,
+      "CONFIDENCE.MEDIUM": 0,
+      "CONFIDENCE.UNDEFINED": 0,
+      "SEVERITY.HIGH": 0,
+      "SEVERITY.LOW": 0,
+      "SEVERITY.MEDIUM": 0,
+      "SEVERITY.UNDEFINED": 0,
+      "loc": 195,
+      "nosec": 0,
+      "skipped_tests": 0
+    },
+    "D:\\my NJU class\\Grade 3\\\u8f6f\u4ef6\u5de5\u7a0b\\\u5b9e\u9a8c4\\project\\waimai\\ui\\pages\\merchant_workbench.py": {
+      "CONFIDENCE.HIGH": 0,
+      "CONFIDENCE.LOW": 0,
+      "CONFIDENCE.MEDIUM": 0,
+      "CONFIDENCE.UNDEFINED": 0,
+      "SEVERITY.HIGH": 0,
+      "SEVERITY.LOW": 0,
+      "SEVERITY.MEDIUM": 0,
+      "SEVERITY.UNDEFINED": 0,
+      "loc": 391,
+      "nosec": 0,
+      "skipped_tests": 0
+    },
+    "D:\\my NJU class\\Grade 3\\\u8f6f\u4ef6\u5de5\u7a0b\\\u5b9e\u9a8c4\\project\\waimai\\ui\\theme.py": {
+      "CONFIDENCE.HIGH": 0,
+      "CONFIDENCE.LOW": 0,
+      "CONFIDENCE.MEDIUM": 0,
+      "CONFIDENCE.UNDEFINED": 0,
+      "SEVERITY.HIGH": 0,
+      "SEVERITY.LOW": 0,
+      "SEVERITY.MEDIUM": 0,
+      "SEVERITY.UNDEFINED": 0,
+      "loc": 102,
+      "nosec": 0,
+      "skipped_tests": 0
+    },
+    "D:\\my NJU class\\Grade 3\\\u8f6f\u4ef6\u5de5\u7a0b\\\u5b9e\u9a8c4\\project\\waimai\\ui\\widgets.py": {
+      "CONFIDENCE.HIGH": 0,
+      "CONFIDENCE.LOW": 0,
+      "CONFIDENCE.MEDIUM": 0,
+      "CONFIDENCE.UNDEFINED": 0,
+      "SEVERITY.HIGH": 0,
+      "SEVERITY.LOW": 0,
+      "SEVERITY.MEDIUM": 0,
+      "SEVERITY.UNDEFINED": 0,
+      "loc": 397,
+      "nosec": 0,
+      "skipped_tests": 0
+    },
+    "_totals": {
+      "CONFIDENCE.HIGH": 7,
+      "CONFIDENCE.LOW": 5,
+      "CONFIDENCE.MEDIUM": 4,
+      "CONFIDENCE.UNDEFINED": 0,
+      "SEVERITY.HIGH": 2,
+      "SEVERITY.LOW": 7,
+      "SEVERITY.MEDIUM": 7,
+      "SEVERITY.UNDEFINED": 0,
+      "loc": 10159,
+      "nosec": 0,
+      "skipped_tests": 0
+    }
+  },
+  "results": [
+    {
+      "code": "84             )\n85         except Exception:  # pylint: disable=broad-exception-caught\n86             pass\n87 \n",
+      "col_offset": 8,
+      "end_col_offset": 16,
+      "filename": "D:\\my NJU class\\Grade 3\\\u8f6f\u4ef6\u5de5\u7a0b\\\u5b9e\u9a8c4\\project\\waimai\\app.py",
+      "issue_confidence": "HIGH",
+      "issue_cwe": {
+        "id": 703,
+        "link": "https://cwe.mitre.org/data/definitions/703.html"
+      },
+      "issue_severity": "LOW",
+      "issue_text": "Try, Except, Pass detected.",
+      "line_number": 85,
+      "line_range": [
+        85,
+        86
+      ],
+      "more_info": "https://bandit.readthedocs.io/en/1.9.4/plugins/b110_try_except_pass.html",
+      "test_id": "B110",
+      "test_name": "try_except_pass"
+    },
+    {
+      "code": "55     marks = \", \".join(f\":{name}\" for name in columns)\n56     sql = f\"INSERT INTO {table} ({names}) VALUES ({marks})\"\n57     return db.insert(sql, columns)\n",
+      "col_offset": 12,
+      "end_col_offset": 24,
+      "filename": "D:\\my NJU class\\Grade 3\\\u8f6f\u4ef6\u5de5\u7a0b\\\u5b9e\u9a8c4\\project\\waimai\\data\\repositories.py",
+      "issue_confidence": "LOW",
+      "issue_cwe": {
+        "id": 89,
+        "link": "https://cwe.mitre.org/data/definitions/89.html"
+      },
+      "issue_severity": "MEDIUM",
+      "issue_text": "Possible SQL injection vector through string-based query construction.",
+      "line_number": 56,
+      "line_range": [
+        56
+      ],
+      "more_info": "https://bandit.readthedocs.io/en/1.9.4/plugins/b608_hardcoded_sql_expressions.html",
+      "test_id": "B608",
+      "test_name": "hardcoded_sql_expressions"
+    },
+    {
+      "code": "63     assignments = \", \".join(f\"{name} = :{name}\" for name in columns)\n64     sql = f\"UPDATE {table} SET {assignments} WHERE {key} = :__key\"\n65     params = dict(columns)\n",
+      "col_offset": 12,
+      "end_col_offset": 19,
+      "filename": "D:\\my NJU class\\Grade 3\\\u8f6f\u4ef6\u5de5\u7a0b\\\u5b9e\u9a8c4\\project\\waimai\\data\\repositories.py",
+      "issue_confidence": "LOW",
+      "issue_cwe": {
+        "id": 89,
+        "link": "https://cwe.mitre.org/data/definitions/89.html"
+      },
+      "issue_severity": "MEDIUM",
+      "issue_text": "Possible SQL injection vector through string-based query construction.",
+      "line_number": 64,
+      "line_range": [
+        64
+      ],
+      "more_info": "https://bandit.readthedocs.io/en/1.9.4/plugins/b608_hardcoded_sql_expressions.html",
+      "test_id": "B608",
+      "test_name": "hardcoded_sql_expressions"
+    },
+    {
+      "code": "157             return 0\n158         sql = (\"SELECT COUNT(*) FROM orders WHERE courier_id = ? \"\n159                f\"AND status IN ({_placeholders(len(ACTIVE_STATUSES))})\")\n160         return int(self._db.scalar(sql, (courier_pk, *ACTIVE_STATUSES), default=0))\n",
+      "col_offset": 15,
+      "end_col_offset": 32,
+      "filename": "D:\\my NJU class\\Grade 3\\\u8f6f\u4ef6\u5de5\u7a0b\\\u5b9e\u9a8c4\\project\\waimai\\data\\repositories.py",
+      "issue_confidence": "LOW",
+      "issue_cwe": {
+        "id": 89,
+        "link": "https://cwe.mitre.org/data/definitions/89.html"
+      },
+      "issue_severity": "MEDIUM",
+      "issue_text": "Possible SQL injection vector through string-based query construction.",
+      "line_number": 158,
+      "line_range": [
+        158,
+        159
+      ],
+      "more_info": "https://bandit.readthedocs.io/en/1.9.4/plugins/b608_hardcoded_sql_expressions.html",
+      "test_id": "B608",
+      "test_name": "hardcoded_sql_expressions"
+    },
+    {
+      "code": "239             params.append(category)\n240         sql = f\"SELECT * FROM dishes WHERE {' AND '.join(conditions)} ORDER BY category, id\"\n241         return [mappers.dish_from_row(row) for row in self._db.query_all(sql, params)]\n",
+      "col_offset": 16,
+      "end_col_offset": 43,
+      "filename": "D:\\my NJU class\\Grade 3\\\u8f6f\u4ef6\u5de5\u7a0b\\\u5b9e\u9a8c4\\project\\waimai\\data\\repositories.py",
+      "issue_confidence": "LOW",
+      "issue_cwe": {
+        "id": 89,
+        "link": "https://cwe.mitre.org/data/definitions/89.html"
+      },
+      "issue_severity": "MEDIUM",
+      "issue_text": "Possible SQL injection vector through string-based query construction.",
+      "line_number": 240,
+      "line_range": [
+        240
+      ],
+      "more_info": "https://bandit.readthedocs.io/en/1.9.4/plugins/b608_hardcoded_sql_expressions.html",
+      "test_id": "B608",
+      "test_name": "hardcoded_sql_expressions"
+    },
+    {
+      "code": "12 import os\n13 import pickle\n14 import random\n",
+      "col_offset": 0,
+      "end_col_offset": 13,
+      "filename": "D:\\my NJU class\\Grade 3\\\u8f6f\u4ef6\u5de5\u7a0b\\\u5b9e\u9a8c4\\project\\waimai\\infra\\planted_flaws.py",
+      "issue_confidence": "HIGH",
+      "issue_cwe": {
+        "id": 502,
+        "link": "https://cwe.mitre.org/data/definitions/502.html"
+      },
+      "issue_severity": "LOW",
+      "issue_text": "Consider possible security implications associated with pickle module.",
+      "line_number": 13,
+      "line_range": [
+        13
+      ],
+      "more_info": "https://bandit.readthedocs.io/en/1.9.4/blacklists/blacklist_imports.html#b403-import-pickle",
+      "test_id": "B403",
+      "test_name": "blacklist"
+    },
+    {
+      "code": "16 import string\n17 import subprocess\n18 \n",
+      "col_offset": 0,
+      "end_col_offset": 17,
+      "filename": "D:\\my NJU class\\Grade 3\\\u8f6f\u4ef6\u5de5\u7a0b\\\u5b9e\u9a8c4\\project\\waimai\\infra\\planted_flaws.py",
+      "issue_confidence": "HIGH",
+      "issue_cwe": {
+        "id": 78,
+        "link": "https://cwe.mitre.org/data/definitions/78.html"
+      },
+      "issue_severity": "LOW",
+      "issue_text": "Consider possible security implications associated with the subprocess module.",
+      "line_number": 17,
+      "line_range": [
+        17
+      ],
+      "more_info": "https://bandit.readthedocs.io/en/1.9.4/blacklists/blacklist_imports.html#b404-import-subprocess",
+      "test_id": "B404",
+      "test_name": "blacklist"
+    },
+    {
+      "code": "22     \"\"\"\u6309\u7528\u6237\u540d\u67e5\u8be2\u7528\u6237\uff08\u6545\u610f\u4f7f\u7528\u5b57\u7b26\u4e32\u62fc\u63a5 SQL\uff09\u3002\"\"\"\n23     sql = f\"SELECT id, username, password_hash FROM users WHERE username = '{username}'\"\n24     return conn.execute(sql).fetchall()\n",
+      "col_offset": 12,
+      "end_col_offset": 76,
+      "filename": "D:\\my NJU class\\Grade 3\\\u8f6f\u4ef6\u5de5\u7a0b\\\u5b9e\u9a8c4\\project\\waimai\\infra\\planted_flaws.py",
+      "issue_confidence": "LOW",
+      "issue_cwe": {
+        "id": 89,
+        "link": "https://cwe.mitre.org/data/definitions/89.html"
+      },
+      "issue_severity": "MEDIUM",
+      "issue_text": "Possible SQL injection vector through string-based query construction.",
+      "line_number": 23,
+      "line_range": [
+        23
+      ],
+      "more_info": "https://bandit.readthedocs.io/en/1.9.4/plugins/b608_hardcoded_sql_expressions.html",
+      "test_id": "B608",
+      "test_name": "hardcoded_sql_expressions"
+    },
+    {
+      "code": "31         f\"ping -n 1 {host}\",\n32         shell=True,\n33         capture_output=True,\n34         text=True,\n35     )\n36     return completed.stdout\n37 \n38 \n",
+      "col_offset": 16,
+      "end_col_offset": 5,
+      "filename": "D:\\my NJU class\\Grade 3\\\u8f6f\u4ef6\u5de5\u7a0b\\\u5b9e\u9a8c4\\project\\waimai\\infra\\planted_flaws.py",
+      "issue_confidence": "HIGH",
+      "issue_cwe": {
+        "id": 78,
+        "link": "https://cwe.mitre.org/data/definitions/78.html"
+      },
+      "issue_severity": "HIGH",
+      "issue_text": "subprocess call with shell=True identified, security issue.",
+      "line_number": 32,
+      "line_range": [
+        30,
+        31,
+        32,
+        33,
+        34,
+        35
+      ],
+      "more_info": "https://bandit.readthedocs.io/en/1.9.4/plugins/b602_subprocess_popen_with_shell_equals_true.html",
+      "test_id": "B602",
+      "test_name": "subprocess_popen_with_shell_equals_true"
+    },
+    {
+      "code": "49     \"\"\"\u517c\u5bb9\u65e7\u5e93\u7684\u53e3\u4ee4\u6458\u8981\uff08\u6545\u610f\u4f7f\u7528\u5df2\u88ab\u653b\u7834\u7684 MD5\uff09\u3002\"\"\"\n50     return hashlib.md5(password.encode(\"utf-8\")).hexdigest()\n51 \n",
+      "col_offset": 11,
+      "end_col_offset": 48,
+      "filename": "D:\\my NJU class\\Grade 3\\\u8f6f\u4ef6\u5de5\u7a0b\\\u5b9e\u9a8c4\\project\\waimai\\infra\\planted_flaws.py",
+      "issue_confidence": "HIGH",
+      "issue_cwe": {
+        "id": 327,
+        "link": "https://cwe.mitre.org/data/definitions/327.html"
+      },
+      "issue_severity": "HIGH",
+      "issue_text": "Use of weak MD5 hash for security. Consider usedforsecurity=False",
+      "line_number": 50,
+      "line_range": [
+        50
+      ],
+      "more_info": "https://bandit.readthedocs.io/en/1.9.4/plugins/b324_hashlib.html",
+      "test_id": "B324",
+      "test_name": "hashlib"
+    },
+    {
+      "code": "56     alphabet = string.digits\n57     return \"\".join(random.choice(alphabet) for _ in range(length))\n58 \n",
+      "col_offset": 19,
+      "end_col_offset": 42,
+      "filename": "D:\\my NJU class\\Grade 3\\\u8f6f\u4ef6\u5de5\u7a0b\\\u5b9e\u9a8c4\\project\\waimai\\infra\\planted_flaws.py",
+      "issue_confidence": "HIGH",
+      "issue_cwe": {
+        "id": 330,
+        "link": "https://cwe.mitre.org/data/definitions/330.html"
+      },
+      "issue_severity": "LOW",
+      "issue_text": "Standard pseudo-random generators are not suitable for security/cryptographic purposes.",
+      "line_number": 57,
+      "line_range": [
+        57
+      ],
+      "more_info": "https://bandit.readthedocs.io/en/1.9.4/blacklists/blacklist_calls.html#b311-random",
+      "test_id": "B311",
+      "test_name": "blacklist"
+    },
+    {
+      "code": "62     \"\"\"\u6062\u590d\u4f1a\u8bdd\u5bf9\u8c61\uff08\u6545\u610f\u5bf9\u4e0d\u53ef\u4fe1\u6570\u636e\u4f7f\u7528 pickle\uff09\u3002\"\"\"\n63     return pickle.loads(blob)\n64 \n",
+      "col_offset": 11,
+      "end_col_offset": 29,
+      "filename": "D:\\my NJU class\\Grade 3\\\u8f6f\u4ef6\u5de5\u7a0b\\\u5b9e\u9a8c4\\project\\waimai\\infra\\planted_flaws.py",
+      "issue_confidence": "HIGH",
+      "issue_cwe": {
+        "id": 502,
+        "link": "https://cwe.mitre.org/data/definitions/502.html"
+      },
+      "issue_severity": "MEDIUM",
+      "issue_text": "Pickle and modules that wrap it can be unsafe when used to deserialize untrusted data, possible security issue.",
+      "line_number": 63,
+      "line_range": [
+        63
+      ],
+      "more_info": "https://bandit.readthedocs.io/en/1.9.4/blacklists/blacklist_calls.html#b301-pickle",
+      "test_id": "B301",
+      "test_name": "blacklist"
+    },
+    {
+      "code": "23 \n24 DEMO_PASSWORD = \"Passw0rd\"\n25 \n",
+      "col_offset": 16,
+      "end_col_offset": 26,
+      "filename": "D:\\my NJU class\\Grade 3\\\u8f6f\u4ef6\u5de5\u7a0b\\\u5b9e\u9a8c4\\project\\waimai\\seed.py",
+      "issue_confidence": "MEDIUM",
+      "issue_cwe": {
+        "id": 259,
+        "link": "https://cwe.mitre.org/data/definitions/259.html"
+      },
+      "issue_severity": "LOW",
+      "issue_text": "Possible hardcoded password: 'Passw0rd'",
+      "line_number": 24,
+      "line_range": [
+        24
+      ],
+      "more_info": "https://bandit.readthedocs.io/en/1.9.4/plugins/b105_hardcoded_password_string.html",
+      "test_id": "B105",
+      "test_name": "hardcoded_password_string"
+    },
+    {
+      "code": "97         for table in _DEMO_TABLES:\n98             services.db.execute(f\"DELETE FROM {table}\")\n99 \n",
+      "col_offset": 34,
+      "end_col_offset": 46,
+      "filename": "D:\\my NJU class\\Grade 3\\\u8f6f\u4ef6\u5de5\u7a0b\\\u5b9e\u9a8c4\\project\\waimai\\seed.py",
+      "issue_confidence": "MEDIUM",
+      "issue_cwe": {
+        "id": 89,
+        "link": "https://cwe.mitre.org/data/definitions/89.html"
+      },
+      "issue_severity": "MEDIUM",
+      "issue_text": "Possible SQL injection vector through string-based query construction.",
+      "line_number": 98,
+      "line_range": [
+        98
+      ],
+      "more_info": "https://bandit.readthedocs.io/en/1.9.4/plugins/b608_hardcoded_sql_expressions.html",
+      "test_id": "B608",
+      "test_name": "hardcoded_sql_expressions"
+    },
+    {
+      "code": "33 #: \u5bc6\u7801\u89c4\u5219\u63d0\u793a\uff08\u4e0e ``domain.rules.PASSWORD_PATTERN`` \u7684\u6587\u6848\u4fdd\u6301\u4e00\u81f4\uff09\u3002\n34 PASSWORD_HINT = \"\u5bc6\u7801\u9700 8~32 \u4f4d\uff0c\u4e14\u540c\u65f6\u5305\u542b\u5b57\u6bcd\u548c\u6570\u5b57\"\n35 \n",
+      "col_offset": 16,
+      "end_col_offset": 69,
+      "filename": "D:\\my NJU class\\Grade 3\\\u8f6f\u4ef6\u5de5\u7a0b\\\u5b9e\u9a8c4\\project\\waimai\\ui\\login_window.py",
+      "issue_confidence": "MEDIUM",
+      "issue_cwe": {
+        "id": 259,
+        "link": "https://cwe.mitre.org/data/definitions/259.html"
+      },
+      "issue_severity": "LOW",
+      "issue_text": "Possible hardcoded password: '\u5bc6\u7801\u9700 8~32 \u4f4d\uff0c\u4e14\u540c\u65f6\u5305\u542b\u5b57\u6bcd\u548c\u6570\u5b57'",
+      "line_number": 34,
+      "line_range": [
+        34
+      ],
+      "more_info": "https://bandit.readthedocs.io/en/1.9.4/plugins/b105_hardcoded_password_string.html",
+      "test_id": "B105",
+      "test_name": "hardcoded_password_string"
+    },
+    {
+      "code": "47 ]\n48 DEFAULT_PASSWORD = \"Passw0rd\"\n49 \n",
+      "col_offset": 19,
+      "end_col_offset": 29,
+      "filename": "D:\\my NJU class\\Grade 3\\\u8f6f\u4ef6\u5de5\u7a0b\\\u5b9e\u9a8c4\\project\\waimai\\ui\\pages\\admin_accounts.py",
+      "issue_confidence": "MEDIUM",
+      "issue_cwe": {
+        "id": 259,
+        "link": "https://cwe.mitre.org/data/definitions/259.html"
+      },
+      "issue_severity": "LOW",
+      "issue_text": "Possible hardcoded password: 'Passw0rd'",
+      "line_number": 48,
+      "line_range": [
+        48
+      ],
+      "more_info": "https://bandit.readthedocs.io/en/1.9.4/plugins/b105_hardcoded_password_string.html",
+      "test_id": "B105",
+      "test_name": "hardcoded_password_string"
+    }
+  ]
+}

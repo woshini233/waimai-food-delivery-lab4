@@ -1,0 +1,86 @@
+{
+  "tool": "bandit",
+  "version": "1.9.4",
+  "command": "bandit.exe -r 实验4\\project\\waimai -f json -o 实验4\\analyze\\bandit\\bandit.json（cwd=实验4\\project，PYTHONPATH=实验4\\project）",
+  "scan_time": "2026-12-09T02:47:23+08:00",
+  "target": "project/waimai（55 个 .py + infra/planted_flaws.py）",
+  "findings": [
+    {
+      "id": "B-008",
+      "file": "waimai/infra/planted_flaws.py",
+      "line": 23,
+      "rule": "B608",
+      "cwe": "CWE-89",
+      "message": "Possible SQL injection vector through string-based query construction.",
+      "planted_defect_id": "P1",
+      "classification": "TP",
+      "reason": "用户名被 f-string 直接拼进 SELECT 语句，`' OR '1'='1` 即可绕过条件 → 真实 SQL 注入。"
+    },
+    {
+      "id": "B-009",
+      "file": "waimai/infra/planted_flaws.py",
+      "line": 32,
+      "rule": "B602",
+      "cwe": "CWE-78",
+      "message": "subprocess call with shell=True identified, security issue.",
+      "planted_defect_id": "P2",
+      "classification": "TP",
+      "reason": "`subprocess.run(..., shell=True)` 且命令串由 `host` 拼接，`127.0.0.1 & whoami` 可执行任意命令 → 真实命令注入。"
+    },
+    {
+      "id": "B-010",
+      "file": "waimai/infra/planted_flaws.py",
+      "line": 50,
+      "rule": "B324",
+      "cwe": "CWE-327",
+      "message": "Use of weak MD5 hash for security. Consider usedforsecurity=False",
+      "planted_defect_id": "P4",
+      "classification": "TP",
+      "reason": "MD5 已可被碰撞/彩虹表攻破，用于口令摘要属弱哈希。"
+    },
+    {
+      "id": "B-011",
+      "file": "waimai/infra/planted_flaws.py",
+      "line": 57,
+      "rule": "B311",
+      "cwe": "CWE-330",
+      "message": "Standard pseudo-random generators are not suitable for security/cryptographic purposes.",
+      "planted_defect_id": "P5",
+      "classification": "TP",
+      "reason": "`random` 为 Mersenne Twister，非密码学安全，验证码可被预测（应使用 `secrets`）。"
+    },
+    {
+      "id": "B-012",
+      "file": "waimai/infra/planted_flaws.py",
+      "line": 63,
+      "rule": "B301",
+      "cwe": "CWE-502",
+      "message": "Pickle and modules that wrap it can be unsafe when used to deserialize untrusted data, possible security issue.",
+      "planted_defect_id": "P6",
+      "classification": "TP",
+      "reason": "对不可信 bytes 直接 `pickle.loads`，可构造恶意 `__reduce__` 执行任意代码 → 反序列化 RCE。"
+    },
+    {
+      "id": "B-013",
+      "file": "waimai/seed.py",
+      "line": 24,
+      "rule": "B105",
+      "cwe": "CWE-798",
+      "message": "Possible hardcoded password: 'Passw0rd'",
+      "planted_defect_id": null,
+      "classification": "TP",
+      "reason": "演示种子账号口令 `DEMO_PASSWORD='Passw0rd'` 硬编码在源码（演示用途但属真实凭证暴露，应走环境变量/交互输入）→ 真实缺陷（同 CWE-798）。"
+    },
+    {
+      "id": "B-016",
+      "file": "waimai/ui/pages/admin_accounts.py",
+      "line": 48,
+      "rule": "B105",
+      "cwe": "CWE-798",
+      "message": "Possible hardcoded password: 'Passw0rd'",
+      "planted_defect_id": null,
+      "classification": "TP",
+      "reason": "员工初始口令常量 `DEFAULT_PASSWORD = \"Passw0rd\"` 硬编码，新员工口令可预测 → 真实缺陷（CWE-798）。"
+    }
+  ]
+}

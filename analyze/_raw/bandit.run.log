@@ -1,0 +1,12 @@
+﻿bandit.exe : [main]	INFO	profile include tests: None
+所在位置 行:3 字符: 1
++ & "F:\lab4-tools\Scripts\bandit.exe" -r "$root\project\waimai" -f jso ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ([main]	INFO	profile include tests: None:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+[main]	INFO	profile exclude tests: None
+[main]	INFO	cli include tests: None
+[main]	INFO	cli exclude tests: None
+Working... ---------------------------------------- 100% 0:00:01
+[json]	INFO	JSON output written to file: D:\my NJU class\Grade 3\�������\ʵ��4\analyze\bandit\bandit.json

@@ -1,0 +1,20 @@
+{
+  "tool": "crosshair",
+  "version": "0.0.116",
+  "command": "crosshair.exe check analyze\\crosshair\\{planted_flaws_spec.py, rules_before_fix_spec.py, rules_after_fix_spec.py} --per_condition_timeout=45（PYTHONPATH=实验4\\project）",
+  "scan_time": "2026-12-09T02:50:40+08:00",
+  "target": "analyze/crosshair 下的契约副本（对应 project/waimai/domain/rules.py 与 infra/planted_flaws.py）",
+  "findings": [
+    {
+      "id": "CH-002",
+      "file": "analyze/crosshair/rules_after_fix_spec.py",
+      "line": 233,
+      "rule": "CrossHair-internal-error:nothing-to-repeat",
+      "cwe": null,
+      "message": "error: error: nothing to repeat at position 0 when calling parse_yuan_no_bare_error('0')",
+      "planted_defect_id": null,
+      "classification": "FP",
+      "reason": "CrossHair 0.0.116 对 `re` 模块（rules.py 的 AMOUNT_TEXT_PATTERN）符号化执行时报内部错误；实机调用 `parse_yuan('0')` 只抛 ValidationError('金额必须大于 0')（见规则单测与手工复现），不存在 'nothing to repeat' → 工具限制导致的误报。"
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+﻿D:\my NJU class\Grade 3\软件工程\实验4\analyze\crosshair\rules_after_fix_spec.py:233: error: error: nothing to repeat at position 0 when calling parse_yuan_no_bare_error('0')

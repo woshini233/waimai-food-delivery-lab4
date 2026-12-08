@@ -1,0 +1,6 @@
+﻿************* Module waimai.infra.planted_flaws
+waimai\infra\planted_flaws.py:30:16: W1510: 'subprocess.run' used without explicitly defining the value for 'check'. (subprocess-run-check)
+
+------------------------------------
+Your code has been rated at 10.00/10
+
