@@ -1,0 +1,12 @@
+2026-12-08T19:00:12.3651762Z             toast(self.window(), exc.message, "error")
+2026-12-08T19:00:12.3729619Z             toast(self.window(), exc.message, "error")
+2026-12-08T19:00:12.3739482Z Your code has been rated at 8.53/10
+2026-12-08T19:00:13.6024538Z             toast(self.window(), exc.message, "error")
+2026-12-08T19:00:13.6034416Z Your code has been rated at 8.53/10
+2026-12-08T19:00:13.6065503Z [36;1mpython -c "import json; d=json.load(open('bandit.json',encoding='utf-8')); print('bandit issues:', len(d.get('results', [])))"[0m
+2026-12-08T19:00:14.8466728Z bandit issues: 16
+2026-12-08T19:00:24.6555538Z waimai/domain/errors.py                   28      6      0      0    79%   47-50, 57-58
+2026-12-08T19:00:25.3291562Z 37 passed in 0.39s
+2026-12-08T19:00:25.8866578Z RESULT {"target": "current", "target_file": "/home/runner/work/waimai-food-delivery-lab4/waimai-food-delivery-lab4/project/waimai/domain/rules.py", "seed": 20261209, "executions": 20000, "elapsed_sec": 0.44, "seeds": 16, "corpus_size": 22, "edges_found": 14, "lines_covered": 15, "validation_rejections": 17005, "crashes": 0, "crash_signatures": [], "crash_dir": "/home/runner/work/waimai-food-delivery-lab4/waimai-food-delivery-lab4/test/fuzz/corpus/crashes"}
+2026-12-08T19:00:26.5412943Z (node:2892) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+2026-12-08T19:00:27.9664234Z (node:2904) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.

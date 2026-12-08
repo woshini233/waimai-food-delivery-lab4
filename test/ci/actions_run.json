@@ -1,0 +1,85 @@
+{
+  "repo": "woshini233/waimai-food-delivery-lab4",
+  "source": "GitHub REST API /actions/runs（2026-12-09 采集）",
+  "runs": [
+    {
+      "id": 48136753489,
+      "name": "lab4-ci",
+      "event": "push",
+      "head_branch": "main",
+      "head_sha": "cddbf4839825496096845a5fc6fad4be053920f8",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-08T18:59:39Z",
+      "updated_at": "2026-12-08T19:00:34Z",
+      "html_url": "https://github.com/woshini233/waimai-food-delivery-lab4/actions/runs/48136753489",
+      "jobs": [
+        {
+          "name": "analysis-and-test",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-08T18:59:43Z",
+          "completed_at": "2026-12-08T19:00:33Z",
+          "steps": [
+            {
+              "name": "Set up job",
+              "conclusion": "success"
+            },
+            {
+              "name": "Checkout",
+              "conclusion": "success"
+            },
+            {
+              "name": "Set up Python 3.12",
+              "conclusion": "success"
+            },
+            {
+              "name": "Install Qt runtime libraries",
+              "conclusion": "success"
+            },
+            {
+              "name": "Install Python dependencies",
+              "conclusion": "success"
+            },
+            {
+              "name": "Pylint project/waimai (report only)",
+              "conclusion": "success"
+            },
+            {
+              "name": "Bandit security scan (report only)",
+              "conclusion": "success"
+            },
+            {
+              "name": "Project regression tests (pytest + coverage)",
+              "conclusion": "success"
+            },
+            {
+              "name": "Lab4 unit and integration tests",
+              "conclusion": "success"
+            },
+            {
+              "name": "Fuzz smoke test (60s)",
+              "conclusion": "success"
+            },
+            {
+              "name": "Upload analysis and test artifacts",
+              "conclusion": "success"
+            },
+            {
+              "name": "Post Set up Python 3.12",
+              "conclusion": "success"
+            },
+            {
+              "name": "Post Checkout",
+              "conclusion": "success"
+            },
+            {
+              "name": "Complete job",
+              "conclusion": "success"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

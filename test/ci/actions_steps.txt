@@ -1,0 +1,23 @@
+仓库: woshini233/waimai-food-delivery-lab4
+Workflow: lab4-ci (.github/workflows/ci.yml)
+Run: #1  id=48136753489  event=push  branch=main
+SHA: cddbf4839825496096845a5fc6fad4be053920f8
+结论: success  创建: 2026-12-08T18:59:39Z  更新: 2026-12-08T19:00:34Z
+页面: https://github.com/woshini233/waimai-food-delivery-lab4/actions/runs/48136753489
+
+== 步骤结论 ==
+[analysis-and-test] completed/success
+  - Set up job: success
+  - Checkout: success
+  - Set up Python 3.12: success
+  - Install Qt runtime libraries: success
+  - Install Python dependencies: success
+  - Pylint project/waimai (report only): success
+  - Bandit security scan (report only): success
+  - Project regression tests (pytest + coverage): success
+  - Lab4 unit and integration tests: success
+  - Fuzz smoke test (60s): success
+  - Upload analysis and test artifacts: success
+  - Post Set up Python 3.12: success
+  - Post Checkout: success
+  - Complete job: success
