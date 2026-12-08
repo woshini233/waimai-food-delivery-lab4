@@ -1,0 +1,6 @@
+$ python ..\test\fuzz\repro.py --target current --expect safe
+(cwd=D:\my NJU class\Grade 3\软件工程\实验4\project, exit=0)
+
+[repro] target=current (D:\my NJU class\Grade 3\软件工程\实验4\project\waimai\domain\rules.py) 崩溃用例 1 条
+[repro] crash_0001.txt: REJECTED(ValidationError: 金额格式不正确：	nan)  input='\tnan'
+[repro] 汇总：崩溃 0 条 / 合法拒绝 1 条 / 共 1 条

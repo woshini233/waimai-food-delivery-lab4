@@ -1,0 +1,7 @@
+$ python ..\test\fuzz\fuzzer.py --target legacy --execs 20000 --time 60
+(cwd=D:\my NJU class\Grade 3\软件工程\实验4\project, exit=0)
+
+[fuzz] target=legacy file=D:\my NJU class\Grade 3\软件工程\实验4\test\fuzz\legacy_parse_yuan.py
+[fuzz] execs<=20000 time<=60.0s seed=20261209 exec_timeout=2.0s
+[fuzz] CRASH #1 ValueError: 'cannot convert float NaN to integer' input='\tnan'
+RESULT {"target": "legacy", "target_file": "D:\\my NJU class\\Grade 3\\软件工程\\实验4\\test\\fuzz\\legacy_parse_yuan.py", "seed": 20261209, "executions": 20000, "elapsed_sec": 0.75, "seeds": 16, "corpus_size": 21, "edges_found": 11, "lines_covered": 12, "validation_rejections": 16134, "crashes": 1, "crash_signatures": [["ValueError", "cannot convert float NaN to integer"]], "crash_dir": "D:\\my NJU class\\Grade 3\\软件工程\\实验4\\test\\fuzz\\corpus\\crashes"}

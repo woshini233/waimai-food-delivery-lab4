@@ -1,0 +1,16 @@
+$ python ..\test\fuzz\repro.py --target legacy --expect crash
+(cwd=D:\my NJU class\Grade 3\软件工程\实验4\project, exit=1)
+
+[repro] target=legacy (D:\my NJU class\Grade 3\软件工程\实验4\test\fuzz\legacy_parse_yuan.py) 崩溃用例 1 条
+[repro] crash_0001.txt: CRASH ValueError: cannot convert float NaN to integer  input='\tnan'
+[repro] 汇总：崩溃 1 条 / 合法拒绝 0 条 / 共 1 条
+
+[stderr]
+Traceback (most recent call last):
+  File "D:\my NJU class\Grade 3\软件工程\实验4\test\fuzz\repro.py", line 44, in replay
+    result = target(text)
+             ^^^^^^^^^^^^
+  File "D:\my NJU class\Grade 3\软件工程\实验4\test\fuzz\legacy_parse_yuan.py", line 40, in parse_yuan
+    return round(value * 100)
+           ^^^^^^^^^^^^^^^^^^
+ValueError: cannot convert float NaN to integer

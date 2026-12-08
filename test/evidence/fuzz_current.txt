@@ -1,0 +1,6 @@
+$ python ..\test\fuzz\fuzzer.py --target current --execs 20000 --time 60 --crash-dir ..\test\fuzz\corpus\crashes_current
+(cwd=D:\my NJU class\Grade 3\软件工程\实验4\project, exit=0)
+
+[fuzz] target=current file=D:\my NJU class\Grade 3\软件工程\实验4\project\waimai\domain\rules.py
+[fuzz] execs<=20000 time<=60.0s seed=20261209 exec_timeout=2.0s
+RESULT {"target": "current", "target_file": "D:\\my NJU class\\Grade 3\\软件工程\\实验4\\project\\waimai\\domain\\rules.py", "seed": 20261209, "executions": 20000, "elapsed_sec": 0.71, "seeds": 16, "corpus_size": 22, "edges_found": 14, "lines_covered": 15, "validation_rejections": 17005, "crashes": 0, "crash_signatures": [], "crash_dir": "..\\test\\fuzz\\corpus\\crashes_current"}

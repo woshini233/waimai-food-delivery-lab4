@@ -1,0 +1,5 @@
+$ python -m pytest ..\test\unit -q -p no:cacheprovider
+(cwd=D:\my NJU class\Grade 3\软件工程\实验4\project, exit=0)
+
+................................                                         [100%]
+32 passed in 0.10s

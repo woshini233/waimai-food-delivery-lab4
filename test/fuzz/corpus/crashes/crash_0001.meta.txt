@@ -1,0 +1,14 @@
+input_repr='\tnan'
+exception=ValueError
+message=cannot convert float NaN to integer
+seed=20261209
+target=legacy
+exec_duration=0.002702s
+
+Traceback (most recent call last):
+  File "D:\my NJU class\Grade 3\软件工程\实验4\test\fuzz\fuzzer.py", line 194, in main
+    target(text)
+  File "D:\my NJU class\Grade 3\软件工程\实验4\test\fuzz\legacy_parse_yuan.py", line 40, in parse_yuan
+    return round(value * 100)
+           ^^^^^^^^^^^^^^^^^^
+ValueError: cannot convert float NaN to integer

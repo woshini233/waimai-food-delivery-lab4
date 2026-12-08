@@ -1,0 +1,5 @@
+被测函数: waimai.domain.rules.parse_yuan
+源码区间: waimai/domain/rules.py:194-223
+语句覆盖: 16/16 = 100.0%
+分支覆盖: 10/10 = 100.0%
+缺失行: 无

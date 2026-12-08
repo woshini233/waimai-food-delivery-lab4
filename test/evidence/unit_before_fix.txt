@@ -1,0 +1,41 @@
+== 修复前证据：project/waimai/domain/rules.py 取 git HEAD(cc93cbc) 原始版本 ==
+== 其余文件与当前工作区一致；命令：pytest _lab4unit/test_price_parser.py -q --tb=line ==
+== 退出码：1 ==
+
+.........FFF.....F.FFFF....F....                                         [100%]
+================================== FAILURES ===================================
+E   AssertionError: T10: '0.005' 解析结果不符
+    assert 0 == 1
+     +  where 0 = parse_yuan('0.005')
+D:\my NJU class\Grade 3\软件工程\实验4\test\unit\test_price_parser.py:64: AssertionError: T10: '0.005' 解析结果不符
+E   AssertionError: T11: '1.005' 解析结果不符
+    assert 100 == 101
+     +  where 100 = parse_yuan('1.005')
+D:\my NJU class\Grade 3\软件工程\实验4\test\unit\test_price_parser.py:64: AssertionError: T11: '1.005' 解析结果不符
+E   AssertionError: T12: '12.345' 解析结果不符
+    assert 1234 == 1235
+     +  where 1234 = parse_yuan('12.345')
+D:\my NJU class\Grade 3\软件工程\实验4\test\unit\test_price_parser.py:64: AssertionError: T12: '12.345' 解析结果不符
+E   Failed: DID NOT RAISE <class 'waimai.domain.errors.ValidationError'>
+D:\my NJU class\Grade 3\软件工程\实验4\test\unit\test_price_parser.py:70: Failed: DID NOT RAISE <class 'waimai.domain.errors.ValidationError'>
+E   Failed: DID NOT RAISE <class 'waimai.domain.errors.ValidationError'>
+D:\my NJU class\Grade 3\软件工程\实验4\test\unit\test_price_parser.py:70: Failed: DID NOT RAISE <class 'waimai.domain.errors.ValidationError'>
+E   Failed: DID NOT RAISE <class 'waimai.domain.errors.ValidationError'>
+D:\my NJU class\Grade 3\软件工程\实验4\test\unit\test_price_parser.py:70: Failed: DID NOT RAISE <class 'waimai.domain.errors.ValidationError'>
+E   ValueError: cannot convert float NaN to integer
+F:\lab4-before\waimai\domain\rules.py:199: ValueError: cannot convert float NaN to integer
+E   ValueError: cannot convert float NaN to integer
+F:\lab4-before\waimai\domain\rules.py:199: ValueError: cannot convert float NaN to integer
+E   Failed: DID NOT RAISE <class 'waimai.domain.errors.ValidationError'>
+D:\my NJU class\Grade 3\软件工程\实验4\test\unit\test_price_parser.py:70: Failed: DID NOT RAISE <class 'waimai.domain.errors.ValidationError'>
+=========================== short test summary info ===========================
+FAILED _lab4unit/test_price_parser.py::test_parse_yuan_accepts[T10-0.005-1]
+FAILED _lab4unit/test_price_parser.py::test_parse_yuan_accepts[T11-1.005-101]
+FAILED _lab4unit/test_price_parser.py::test_parse_yuan_accepts[T12-12.345-1235]
+FAILED _lab4unit/test_price_parser.py::test_parse_yuan_rejects[T18-0.004] - F...
+FAILED _lab4unit/test_price_parser.py::test_parse_yuan_rejects[T20-+5] - Fail...
+FAILED _lab4unit/test_price_parser.py::test_parse_yuan_rejects[T21-1e3] - Fai...
+FAILED _lab4unit/test_price_parser.py::test_parse_yuan_rejects[T22-nan] - Val...
+FAILED _lab4unit/test_price_parser.py::test_parse_yuan_rejects[T23-NaN] - Val...
+FAILED _lab4unit/test_price_parser.py::test_parse_yuan_rejects[T28-\uff11\uff12]
+9 failed, 23 passed in 0.20s
